@@ -2,7 +2,9 @@
 
 Verkaufsseite für das Mentoring von Hygge Homes. Ein Onepager mit zwei Rechtsseiten und einem Anfrageformular, das per E-Mail versendet.
 
-Stand: Drittes Feedback von Thilo eingearbeitet, Zahlen auf Stand November 2026, Rechtstexte final. Es gibt keine Platzhalter mehr. Offene Punkte stehen in [ROADMAP.md](ROADMAP.md).
+Stand: Die Seite ist unter https://www.hygge-homes-academy.de erreichbar (seit 20. Dezember 2026). Drittes Feedback von Thilo eingearbeitet, Zahlen auf Stand November 2026, Rechtstexte final. Es gibt keine Platzhalter mehr.
+
+Die vollständige Projektdokumentation steht in [docs/PROJEKTSTATUS.md](docs/PROJEKTSTATUS.md). Sie ist führend. [ROADMAP.md](ROADMAP.md) ist die Kurzfassung der offenen Punkte.
 
 ## Technik
 
@@ -59,7 +61,7 @@ Vorlage: `.env.example`. Lokal als `.env.local` anlegen, bei Vercel in den Proje
 | `SMTP_PASS` | ja | Passwort des Postfachs |
 | `MAIL_FROM` | ja | Absenderadresse. Muss `SMTP_USER` entsprechen |
 | `MAIL_TO` | ja | Empfänger der Anfragen |
-| `MAIL_CC` | nein | Kopie an eine weitere Adresse. Die Datenschutzerklärung nennt eine Kopie an ein zweites Postfach, deshalb für den Livegang setzen |
+| `MAIL_CC` | nein | Kopie an eine weitere Adresse. Die Datenschutzerklärung nennt eine Kopie an ein zweites Postfach, deshalb muss die Variable in Production gesetzt sein. Dort ist sie gesetzt (Stand 20. Dezember 2026) |
 | `SITE_URL` | nein | Öffentliche Adresse der Seite für Metadaten. Ohne Angabe wird die Adresse von Vercel verwendet |
 
 Verhalten, wenn Variablen fehlen:
@@ -175,9 +177,12 @@ Oswald und Jost liegen als variable WOFF2 unter `app/fonts/` und werden über `n
 
 ## Deployment bei Vercel
 
-1. Repository in Vercel importieren. Framework Next.js, Node 22.
-2. Umgebungsvariablen setzen (siehe oben).
-3. Auf der Preview eine Testanfrage senden und den Eingang im Postfach prüfen.
+Das Projekt ist mit Vercel verbunden (Projekt `mentoring-by-anna-und-thilo`).
+
+- **Production:** https://www.hygge-homes-academy.de. Sie zeigt den Stand von main und ändert sich nur durch einen Merge. Die Adresse ohne www leitet dorthin weiter.
+- **Vorschau:** Für jeden Branch und PR baut Vercel eine eigene Adresse auf vercel.app. Sie steht im PR. Testanfragen dort gehen an die Testadresse der Vorschau.
+- **Einstellungen:** Functions-Region `fra1`, Node.js 22.x.
+- **Umgebungsvariablen:** siehe oben. Änderungen greifen erst nach einem neuen Deployment.
 
 Sicherheits-Header setzt `next.config.ts`. HSTS ist nur in Production aktiv.
 

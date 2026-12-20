@@ -1,6 +1,8 @@
 # Roadmap
 
-Stand: 20. Dezember 2026. Domain `hygge-homes-academy.de` ist verbunden und erreichbar. Drittes Feedback von Thilo eingearbeitet, Zahlen auf Stand November 2026, Rechtstexte final. Diese Datei sammelt Entscheidungen, Platzhalter und offene Punkte.
+Stand: 20. Dezember 2026. Domain `hygge-homes-academy.de` ist verbunden und erreichbar. Drittes Feedback von Thilo eingearbeitet, Zahlen auf Stand November 2026, Rechtstexte final.
+
+Führend ist [docs/PROJEKTSTATUS.md](docs/PROJEKTSTATUS.md). Diese Datei ist die Kurzfassung für das Repo: Entscheidungen, Stand und offene Punkte. Weicht sie ab, gilt PROJEKTSTATUS.
 
 ## Entscheidungen
 
@@ -65,17 +67,23 @@ Final. Die freigegebenen Fassungen liegen unverändert unter `docs/rechtstexte/`
 - Das Kästchen im Formular lautet „Ich habe die Datenschutzerklärung gelesen.“ Es formuliert keine Einwilligung.
 - Änderungen an den Rechtstexten: zuerst die Datei unter `docs/rechtstexte/` freigeben lassen, dann `content/site.ts` nachziehen.
 - Die Datenschutzerklärung nennt in Abschnitt 6 die Links zu den Partnern.
-- Das Impressum nennt im Bildnachweis die Fotos und Logos der Partner. Diese Zeile muss Thilo noch freigeben.
+- Das Impressum nennt im Bildnachweis die Fotos und Logos der Partner. Thilo hat auch diese Zeile freigegeben.
 
 ## Offen bis zum Livegang
 
-Stand 20. Dezember 2026. Die Reihenfolge der offenen Punkte ist unverändert.
+Stand 20. Dezember 2026. Reihenfolge und Einzelheiten stehen in `docs/PROJEKTSTATUS.md`, Abschnitt 9 bis 11.
 
-- [ ] **Freigaben der Partner.** GoLet und Mertens Schabow müssen Fotos, Namen und Logos freigeben. Die Schreibweise „Johannes Leutgeb, Geschäftsführer“ gegen das Impressum von GoLet prüfen. Thilo gibt die neue Zeile im Bildnachweis frei.
-- [ ] **MAIL_CC.** In Vercel für Production setzen. Die Datenschutzerklärung nennt eine Kopie an ein zweites Postfach. Ohne `MAIL_CC` geht keine Kopie raus. Die Bestätigung des Owners mit der Adresse steht noch aus.
-- [ ] **Hauptadresse und `SITE_URL`.** Die Domain ist verbunden (siehe unten). Offen ist, ob die Hauptadresse mit oder ohne www gilt. Danach `SITE_URL` in Vercel setzen.
-- [ ] **Vercel Pro.** Projekt auf Vercel Pro umstellen. Die Bestätigung des Owners steht noch aus.
-- [ ] **Livegang.** Testanfrage über die neue Domain senden und den Eingang bei Thilo und im zweiten Postfach prüfen (Bestätigung steht noch aus). Kanonische Adresse, Sitemap und robots folgen im Livegang-PR. Erst dann `ALLOW_INDEXING = true`. Bis dahin bleibt `ALLOW_INDEXING` auf `false`.
+Owner-Schritte:
+
+- [ ] **Vercel Pro.** Nicht abgeschlossen, vom Owner zurückgestellt. Bleibt offen.
+- [ ] **PR #7 mergen.** Er legt `docs/PROJEKTSTATUS.md` im Repo ab.
+- [ ] **Antwortadresse prüfen.** Auf eine echte Testanfrage antworten: Die Antwort muss an den Anfragenden gehen.
+- [ ] **Schreibweise prüfen.** „Johannes Leutgeb, Geschäftsführer“ gegen das Impressum von GoLet.
+- [ ] **Vorprüfung** durch Claude Code laufen lassen.
+- [ ] **Logos entscheiden.** Logo von Mertens Schabow tauschen oder beide Logos entfernen.
+- [ ] **Livegang-PR.** Indexierung, kanonische Adresse, Sitemap und robots. Bis dahin bleibt `ALLOW_INDEXING` auf `false`.
+
+Bei Thilo offen: Antwort zu den Partner-Calls, bessere Partnerbilder, Teilnehmerstimmen.
 
 ### Erledigt am 20. Dezember 2026
 
@@ -83,10 +91,12 @@ Vom Owner bestätigt:
 
 - Domain `hygge-homes-academy.de` ist in Vercel hinzugefügt.
 - DNS bei Strato ist gesetzt: A-Record auf die Hauptdomain, CNAME auf www.
-- Die Seite ist über die Domain erreichbar.
+- Die Seite ist über die Domain erreichbar. Hauptadresse ist https://www.hygge-homes-academy.de, die Adresse ohne www leitet dorthin weiter.
 - Vercel: Functions-Region `fra1`, Node.js-Version 22.x.
+- `MAIL_CC` ist für Production gesetzt und bestätigt.
+- Testanfrage über die neue Domain ist bei Thilo und im zweiten Postfach angekommen.
 
-Früher erledigt: Platzhalter ersetzt, Bilder geliefert, Rechtstexte final, Zahlen aktualisiert, Partner ergänzt.
+Früher erledigt: Platzhalter ersetzt, Bilder geliefert, Rechtstexte final, Zahlen aktualisiert, Partner ergänzt, Freigaben von GoLet, Mertens Schabow und Thilo (Bildnachweis) liegen vor (Stand 23. November 2026, laut Owner).
 
 ## Beantwortete Rückfragen aus Runde 1
 
@@ -102,4 +112,4 @@ Früher erledigt: Platzhalter ersetzt, Bilder geliefert, Rechtstexte final, Zahl
 - Das Favicon (`app/icon.svg`) ist ein neutrales Hauszeichen in den Seitenfarben. Ein Logo von Hygge Homes fehlt.
 - Wortmarke in der Kopfzeile ist reiner Text. Ein Logo kann sie später ersetzen.
 - Sitemap und robots.txt fehlen bewusst, solange die Seite nicht indexiert werden soll. Sie folgen zusammen mit der kanonischen Adresse im Livegang-PR.
-- `CLAUDE.md` und `docs/PROJEKTSTATUS.md` gibt es im Repository nicht (geprüft am 20. Dezember 2026 auf main und allen Branches). Projektregeln stehen in `AGENTS.md`, der Stand in dieser Datei. Sobald `docs/PROJEKTSTATUS.md` im Repository liegt, ist sie führend und diese Datei wird daran abgeglichen.
+- `docs/PROJEKTSTATUS.md` und `CLAUDE.md` liegen seit PR #7 im Repository. Vorher gab es beide nicht. `AGENTS.md` und `CLAUDE.md` verweisen auf PROJEKTSTATUS.
