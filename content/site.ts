@@ -36,6 +36,13 @@ export const PODCAST_URL =
 
 export const HYGGE_HOMES_URL = "https://hygge-homes.de";
 
+/**
+ * Hauptadresse der Seite. Sie ist die Basis für absolute Adressen in den
+ * Metadaten, zum Beispiel für das Vorschaubild geteilter Links. Die Adresse
+ * ohne www leitet in Vercel hierher weiter.
+ */
+export const HAUPTADRESSE = "https://www.hygge-homes-academy.de";
+
 /** Telefonnummer, wie sie auf der Seite steht. */
 export const TELEFON = "+49 4171 60 888 20";
 
@@ -124,6 +131,13 @@ export const meta = {
   /* Höchstens 155 Zeichen, du-Ansprache, kein Versprechen. Ein Test prüft die Länge. */
   beschreibung:
     "Persönliche Begleitung beim Aufbau deines Business, passend zu deinem Familienleben. Unser Schwerpunkt ist die Kurzzeitvermietung.",
+  /**
+   * Alt-Text des Vorschaubilds für geteilte Links (app/opengraph-image.jpg
+   * und app/twitter-image.jpg). Derselbe Text steht in den beiden Dateien
+   * *.alt.txt daneben, ein Test hält sie gleich.
+   */
+  vorschaubildAlt:
+    "Anna und Thilo stehen nebeneinander zwischen Birken und lächeln in die Kamera",
   impressumTitel: "Impressum | Mentoring by Anna & Thilo",
   datenschutzTitel: "Datenschutz | Mentoring by Anna & Thilo",
 };

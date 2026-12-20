@@ -1,22 +1,26 @@
+import { HAUPTADRESSE } from "@/content/site";
+
 /*
  * Basisadresse der Seite für absolute Verweise in den Metadaten.
- * Reihenfolge: SITE_URL, Produktionsadresse von Vercel, Vorschauadresse
- * von Vercel, lokale Entwicklung.
+ *
+ * Standard ist die Hauptadresse aus content/site.ts. Sie gilt auf jedem
+ * Deployment, auch in der Vorschau und lokal: Geteilte Links und ihr
+ * Vorschaubild zeigen so immer auf die Hauptadresse. In Vercel ist dafür
+ * kein Schritt nötig.
+ *
+ * SITE_URL bleibt als optionale Überschreibung, zum Beispiel für einen
+ * Umzug der Domain. Ein ungültiger Wert wird ignoriert.
  */
-export function siteUrl(env: NodeJS.ProcessEnv = process.env): URL {
-  const kandidaten = [
-    env.SITE_URL,
-    env.VERCEL_PROJECT_PRODUCTION_URL,
-    env.VERCEL_URL,
-  ];
-  for (const kandidat of kandidaten) {
-    const wert = kandidat?.trim();
-    if (!wert) continue;
+export type Umgebung = Record<string, string | undefined>;
+
+export function siteUrl(env: Umgebung = process.env): URL {
+  const wert = env.SITE_URL?.trim();
+  if (wert) {
     try {
       return new URL(wert.startsWith("http") ? wert : `https://${wert}`);
     } catch {
-      // Ungültiger Wert: nächsten Kandidaten versuchen.
+      // Ungültiger Wert: Es gilt die Hauptadresse.
     }
   }
-  return new URL("http://localhost:3000");
+  return new URL(HAUPTADRESSE);
 }

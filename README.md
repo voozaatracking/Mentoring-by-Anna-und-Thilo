@@ -37,6 +37,7 @@ Weitere Befehle:
 | `npm run start` | Produktions-Build lokal starten |
 | `npm run bilder` | Bildregister neu erzeugen |
 | `npm run bilder:umbenennen` | Originaldateien per `git mv` auf die Zielnamen umbenennen |
+| `npm run vorschaubild` | Vorschaubild für geteilte Links neu erzeugen (1200 x 630 aus `anna-thilo-bank.jpg`) |
 
 Vor jedem Commit: Lint, Tests und Build. Vor dem Build den Ordner `.next` löschen.
 

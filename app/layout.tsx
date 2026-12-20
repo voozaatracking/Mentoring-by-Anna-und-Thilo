@@ -6,12 +6,10 @@ import { Kopfzeile } from "@/components/Kopfzeile";
 import {
   ALLOW_INDEXING,
   SITE_NAME,
-  bilder,
   kopfzeile,
   meta,
   ui,
 } from "@/content/site";
-import { bildDateien } from "@/lib/bilder.generated";
 import { siteUrl } from "@/lib/site-url";
 
 /*
@@ -33,21 +31,11 @@ const jost = localFont({
 });
 
 /*
- * Open-Graph-Bild aus dem Einstiegsbild, über die Bildoptimierung auf
- * 1200px Breite verkleinert. Fehlt das Einstiegsbild, entfällt die Angabe.
+ * Vorschaubild für geteilte Links: app/opengraph-image.jpg und
+ * app/twitter-image.jpg mit den Alt-Texten in *.alt.txt. Next bindet die
+ * Dateien über die Metadaten-Konventionen des App Routers ein. Die Adresse
+ * des Bilds ist absolut und liegt auf der Hauptadresse (metadataBase).
  */
-const heroDatei = bildDateien[bilder.hero.datei];
-const ogBilder = heroDatei
-  ? [
-      {
-        url: `/_next/image?url=${encodeURIComponent(heroDatei.src)}&w=1200&q=75`,
-        width: 1200,
-        height: Math.round((1200 * heroDatei.height) / heroDatei.width),
-        alt: bilder.hero.alt,
-      },
-    ]
-  : undefined;
-
 export const metadata: Metadata = {
   metadataBase: siteUrl(),
   title: meta.titel,
@@ -61,13 +49,11 @@ export const metadata: Metadata = {
     siteName: SITE_NAME,
     title: meta.titel,
     description: meta.beschreibung,
-    images: ogBilder,
   },
   twitter: {
-    card: ogBilder ? "summary_large_image" : "summary",
+    card: "summary_large_image",
     title: meta.titel,
     description: meta.beschreibung,
-    images: ogBilder,
   },
 };
 

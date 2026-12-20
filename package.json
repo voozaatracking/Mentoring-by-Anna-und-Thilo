@@ -12,7 +12,8 @@
     "bilder": "node scripts/bilder.mjs",
     "bilder:umbenennen": "node scripts/bilder.mjs --umbenennen",
     "predev": "node scripts/bilder.mjs",
-    "prebuild": "node scripts/bilder.mjs"
+    "prebuild": "node scripts/bilder.mjs",
+    "vorschaubild": "node scripts/vorschaubild.mjs"
   },
   "dependencies": {
     "next": "16.4.6",

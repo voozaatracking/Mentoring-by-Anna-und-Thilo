@@ -56,7 +56,7 @@ Alle 16 Bilder liegen unter ihren Zielnamen in `assets/images/`: zwölf eigene B
 - Bildausschnitte sind geprüft: Einstieg (mobil und Desktop), Porträts (4:5, Gesicht im oberen Drittel), übrige Fotos im Originalformat 3:2 oder 2:3.
 - Ausnahme: `hygge-homes-ruecken.jpg` ist seit dem Tausch 16:9 und steht mittig im Rahmen 3:2. Beide Personen sind ganz sichtbar. Die Auflösung ist mit 1376 Pixel Breite geringer als bei den übrigen Fotos (2500 Pixel).
 - Die vier Wohnungsbilder haben keine Beschriftung mehr.
-- Das Open-Graph-Bild entsteht automatisch aus dem Einstiegsbild.
+- Das Vorschaubild für geteilte Links (Open Graph und Twitter, 1200 x 630) ist ein Ausschnitt aus `anna-thilo-bank.jpg`. Es liegt als `app/opengraph-image.jpg` und `app/twitter-image.jpg` vor, `npm run vorschaubild` erzeugt es neu. Die Bildadresse ist absolut und liegt auf der Hauptadresse.
 - Partnerfotos stehen im Rahmen 3:2. `partner-golet.png` hat transparente Ecken und rechts eine halbtransparente Pixelspalte. Der Ausschnitt (18 Prozent von oben, Skalierung 1,03) verdeckt beides. Das Teamfoto steht mittig, kein Gesicht ist angeschnitten.
 
 ## Rechtstexte
