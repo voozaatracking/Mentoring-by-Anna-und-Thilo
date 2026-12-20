@@ -1,6 +1,6 @@
 # Roadmap
 
-Stand: 20. Dezember 2026, nach PR #7. Domain `hygge-homes-academy.de` ist verbunden und erreichbar. Mit dem Merge von PR #7 ist die Seite in Production für Suchmaschinen freigegeben. Drittes Feedback von Thilo eingearbeitet, Zahlen auf Stand November 2026, Rechtstexte final.
+Stand: 20. Dezember 2026, nach PR #8. Domain `hygge-homes-academy.de` ist verbunden und erreichbar. Seit dem Merge von PR #7 ist die Seite in Production für Suchmaschinen freigegeben. Drittes Feedback von Thilo eingearbeitet, Zahlen auf Stand November 2026, Rechtstexte final.
 
 Führend ist [docs/PROJEKTSTATUS.md](docs/PROJEKTSTATUS.md). Diese Datei ist die Kurzfassung für das Repo: Entscheidungen, Stand und offene Punkte. Weicht sie ab, gilt PROJEKTSTATUS.
 
@@ -86,8 +86,9 @@ Stand 20. Dezember 2026. Reihenfolge und Einzelheiten stehen in `docs/PROJEKTSTA
 Owner-Schritte:
 
 - [ ] **Vercel Pro.** Nicht abgeschlossen, vom Owner zurückgestellt. Bleibt offen.
-- [ ] **PR #7 mergen.** Er legt `docs/PROJEKTSTATUS.md` im Repo ab und gibt die Seite in Production für Suchmaschinen frei.
-- [ ] **Nach dem Merge prüfen.** https://www.hygge-homes-academy.de/robots.txt und https://www.hygge-homes-academy.de/sitemap.xml im Browser aufrufen, einen Link teilen und das Vorschaubild ansehen, Testanfrage über die Domain senden.
+- [x] **PR #7 mergen.** Gemerged am 20. Dezember 2026.
+- [ ] **PR #8 mergen.** Er legt die Prompt-Vorlagen in `docs/PROJEKTSTATUS.md`, Abschnitt 13, ab.
+- [ ] **Livegang auf der Domain prüfen.** https://www.hygge-homes-academy.de/robots.txt und https://www.hygge-homes-academy.de/sitemap.xml im Browser aufrufen, einen Link teilen und das Vorschaubild ansehen, Testanfrage über die Domain senden.
 - [ ] **`SITE_URL` in Vercel prüfen.** Die Variable wird nicht gebraucht. Ist sie gesetzt, muss sie https://www.hygge-homes-academy.de lauten oder gelöscht werden.
 - [ ] **Antwortadresse prüfen.** Auf eine echte Testanfrage antworten: Die Antwort muss an den Anfragenden gehen.
 - [ ] **Schreibweise prüfen.** „Johannes Leutgeb, Geschäftsführer“ gegen das Impressum von GoLet.
