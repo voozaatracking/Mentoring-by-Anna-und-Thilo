@@ -23,8 +23,15 @@ import type { Stufe } from "@/lib/selbsttest";
  */
 export const SHOW_PLACEHOLDER_MARKS = false;
 
-/** Solange false, setzt die Seite robots auf noindex. */
-export const ALLOW_INDEXING = false;
+/**
+ * Freigabe für Suchmaschinen. Seit dem Livegang true.
+ *
+ * Der Schalter allein gibt nichts frei: Zusätzlich muss der Build in
+ * Production bei Vercel laufen (siehe lib/indexierung.ts). Vorschau und
+ * lokale Builds tragen immer noindex. Auf false gesetzt, ist die Seite
+ * überall von der Indexierung ausgeschlossen.
+ */
+export const ALLOW_INDEXING = true;
 
 /** Sichtbare Ausweichadresse, falls das Formular nicht funktioniert. */
 export const CONTACT_EMAIL = "info@hygge-homes.de";
@@ -38,8 +45,8 @@ export const HYGGE_HOMES_URL = "https://hygge-homes.de";
 
 /**
  * Hauptadresse der Seite. Sie ist die Basis für absolute Adressen in den
- * Metadaten, zum Beispiel für das Vorschaubild geteilter Links. Die Adresse
- * ohne www leitet in Vercel hierher weiter.
+ * Metadaten: kanonische Adresse, Sitemap, robots und Vorschaubild geteilter
+ * Links. Die Adresse ohne www leitet in Vercel hierher weiter.
  */
 export const HAUPTADRESSE = "https://www.hygge-homes-academy.de";
 
