@@ -1,6 +1,6 @@
 # Roadmap
 
-Stand: Drittes Feedback von Thilo eingearbeitet. Zahlen auf Stand November 2026, Calls mit den Partnern neutral benannt, Rechtstexte final. Diese Datei sammelt Entscheidungen, Platzhalter und offene Punkte.
+Stand: 20. Dezember 2026. Domain `hygge-homes-academy.de` ist verbunden und erreichbar. Drittes Feedback von Thilo eingearbeitet, Zahlen auf Stand November 2026, Rechtstexte final. Diese Datei sammelt Entscheidungen, Platzhalter und offene Punkte.
 
 ## Entscheidungen
 
@@ -69,15 +69,24 @@ Final. Die freigegebenen Fassungen liegen unverändert unter `docs/rechtstexte/`
 
 ## Offen bis zum Livegang
 
-Offen sind diese fünf Punkte:
+Stand 20. Dezember 2026. Die Reihenfolge der offenen Punkte ist unverändert.
 
 - [ ] **Freigaben der Partner.** GoLet und Mertens Schabow müssen Fotos, Namen und Logos freigeben. Die Schreibweise „Johannes Leutgeb, Geschäftsführer“ gegen das Impressum von GoLet prüfen. Thilo gibt die neue Zeile im Bildnachweis frei.
-- [ ] **MAIL_CC.** In Vercel setzen. Die Datenschutzerklärung nennt eine Kopie an ein zweites Postfach. Ohne `MAIL_CC` geht keine Kopie raus.
-- [ ] **Domain.** Festlegen, in Vercel verbinden und als `SITE_URL` setzen.
-- [ ] **Vercel Pro.** Projekt auf Vercel Pro umstellen.
-- [ ] **Livegang.** Umgebungsvariablen prüfen, Testanfrage senden, dann `ALLOW_INDEXING = true`.
+- [ ] **MAIL_CC.** In Vercel für Production setzen. Die Datenschutzerklärung nennt eine Kopie an ein zweites Postfach. Ohne `MAIL_CC` geht keine Kopie raus. Die Bestätigung des Owners mit der Adresse steht noch aus.
+- [ ] **Hauptadresse und `SITE_URL`.** Die Domain ist verbunden (siehe unten). Offen ist, ob die Hauptadresse mit oder ohne www gilt. Danach `SITE_URL` in Vercel setzen.
+- [ ] **Vercel Pro.** Projekt auf Vercel Pro umstellen. Die Bestätigung des Owners steht noch aus.
+- [ ] **Livegang.** Testanfrage über die neue Domain senden und den Eingang bei Thilo und im zweiten Postfach prüfen (Bestätigung steht noch aus). Kanonische Adresse, Sitemap und robots folgen im Livegang-PR. Erst dann `ALLOW_INDEXING = true`. Bis dahin bleibt `ALLOW_INDEXING` auf `false`.
 
-Erledigt: Platzhalter ersetzt, Bilder geliefert, Rechtstexte final, Zahlen aktualisiert, Partner ergänzt.
+### Erledigt am 20. Dezember 2026
+
+Vom Owner bestätigt:
+
+- Domain `hygge-homes-academy.de` ist in Vercel hinzugefügt.
+- DNS bei Strato ist gesetzt: A-Record auf die Hauptdomain, CNAME auf www.
+- Die Seite ist über die Domain erreichbar.
+- Vercel: Functions-Region `fra1`, Node.js-Version 22.x.
+
+Früher erledigt: Platzhalter ersetzt, Bilder geliefert, Rechtstexte final, Zahlen aktualisiert, Partner ergänzt.
 
 ## Beantwortete Rückfragen aus Runde 1
 
@@ -92,5 +101,5 @@ Erledigt: Platzhalter ersetzt, Bilder geliefert, Rechtstexte final, Zahlen aktua
 - Das Formular braucht JavaScript. Ohne JavaScript zeigt es die Ausweichadresse.
 - Das Favicon (`app/icon.svg`) ist ein neutrales Hauszeichen in den Seitenfarben. Ein Logo von Hygge Homes fehlt.
 - Wortmarke in der Kopfzeile ist reiner Text. Ein Logo kann sie später ersetzen.
-- Sitemap und robots.txt fehlen bewusst, solange die Seite nicht indexiert werden soll.
-- `CLAUDE.md` und `docs/PROJEKTSTATUS.md` gibt es im Repository nicht. Projektregeln stehen in `AGENTS.md`, der Stand in dieser Datei.
+- Sitemap und robots.txt fehlen bewusst, solange die Seite nicht indexiert werden soll. Sie folgen zusammen mit der kanonischen Adresse im Livegang-PR.
+- `CLAUDE.md` und `docs/PROJEKTSTATUS.md` gibt es im Repository nicht (geprüft am 20. Dezember 2026 auf main und allen Branches). Projektregeln stehen in `AGENTS.md`, der Stand in dieser Datei. Sobald `docs/PROJEKTSTATUS.md` im Repository liegt, ist sie führend und diese Datei wird daran abgeglichen.
