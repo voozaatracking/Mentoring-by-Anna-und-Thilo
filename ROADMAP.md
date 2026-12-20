@@ -1,6 +1,6 @@
 # Roadmap
 
-Stand: 20. Dezember 2026. Domain `hygge-homes-academy.de` ist verbunden und erreichbar. Drittes Feedback von Thilo eingearbeitet, Zahlen auf Stand November 2026, Rechtstexte final.
+Stand: 20. Dezember 2026, nach PR #7. Domain `hygge-homes-academy.de` ist verbunden und erreichbar. Mit dem Merge von PR #7 ist die Seite in Production für Suchmaschinen freigegeben. Drittes Feedback von Thilo eingearbeitet, Zahlen auf Stand November 2026, Rechtstexte final.
 
 Führend ist [docs/PROJEKTSTATUS.md](docs/PROJEKTSTATUS.md). Diese Datei ist die Kurzfassung für das Repo: Entscheidungen, Stand und offene Punkte. Weicht sie ab, gilt PROJEKTSTATUS.
 
@@ -69,23 +69,36 @@ Final. Die freigegebenen Fassungen liegen unverändert unter `docs/rechtstexte/`
 - Die Datenschutzerklärung nennt in Abschnitt 6 die Links zu den Partnern.
 - Das Impressum nennt im Bildnachweis die Fotos und Logos der Partner. Thilo hat auch diese Zeile freigegeben.
 
-## Offen bis zum Livegang
+## Suchmaschinen und geteilte Links
+
+Umgesetzt mit PR #7. Einzelheiten im README, Abschnitt „Suchmaschinen“.
+
+- `ALLOW_INDEXING` steht auf `true`. Freigegeben ist nur das Production-Deployment bei Vercel (`VERCEL_ENV` ist `production`). Vorschau-Deployments und lokale Builds tragen `noindex`, ihre `robots.txt` sperrt alles.
+- Kanonische Adresse und Basis der Metadaten ist https://www.hygge-homes-academy.de. Sie steht einmal im Code, als `HAUPTADRESSE` in `content/site.ts`. `SITE_URL` überschreibt sie nur, wenn die Variable gesetzt ist.
+- Die Sitemap enthält nur die Startseite auf der Hauptadresse.
+- Impressum und Datenschutz bleiben erreichbar, tragen immer `noindex` und stehen nicht in der Sitemap.
+- Vorschaubild für geteilte Links: siehe Abschnitt Bilder.
+
+## Offene Schritte
 
 Stand 20. Dezember 2026. Reihenfolge und Einzelheiten stehen in `docs/PROJEKTSTATUS.md`, Abschnitt 9 bis 11.
 
 Owner-Schritte:
 
 - [ ] **Vercel Pro.** Nicht abgeschlossen, vom Owner zurückgestellt. Bleibt offen.
-- [ ] **PR #7 mergen.** Er legt `docs/PROJEKTSTATUS.md` im Repo ab.
+- [ ] **PR #7 mergen.** Er legt `docs/PROJEKTSTATUS.md` im Repo ab und gibt die Seite in Production für Suchmaschinen frei.
+- [ ] **Nach dem Merge prüfen.** https://www.hygge-homes-academy.de/robots.txt und https://www.hygge-homes-academy.de/sitemap.xml im Browser aufrufen, einen Link teilen und das Vorschaubild ansehen, Testanfrage über die Domain senden.
+- [ ] **`SITE_URL` in Vercel prüfen.** Die Variable wird nicht gebraucht. Ist sie gesetzt, muss sie https://www.hygge-homes-academy.de lauten oder gelöscht werden.
 - [ ] **Antwortadresse prüfen.** Auf eine echte Testanfrage antworten: Die Antwort muss an den Anfragenden gehen.
 - [ ] **Schreibweise prüfen.** „Johannes Leutgeb, Geschäftsführer“ gegen das Impressum von GoLet.
-- [ ] **Vorprüfung** durch Claude Code laufen lassen.
+- [ ] **Prüfbericht** durch Claude Code laufen lassen (Bildgrößen, Build-Größe, Barrierefreiheit).
 - [ ] **Logos entscheiden.** Logo von Mertens Schabow tauschen oder beide Logos entfernen.
-- [ ] **Livegang-PR.** Indexierung, kanonische Adresse, Sitemap und robots. Bis dahin bleibt `ALLOW_INDEXING` auf `false`.
 
 Bei Thilo offen: Antwort zu den Partner-Calls, bessere Partnerbilder, Teilnehmerstimmen.
 
 ### Erledigt am 20. Dezember 2026
+
+Mit PR #7 umgesetzt: Dokumentation im Repo, Vorschaubild für geteilte Links, Freigabe für Suchmaschinen mit kanonischer Adresse, robots und Sitemap.
 
 Vom Owner bestätigt:
 
@@ -111,5 +124,6 @@ Früher erledigt: Platzhalter ersetzt, Bilder geliefert, Rechtstexte final, Zahl
 - Das Formular braucht JavaScript. Ohne JavaScript zeigt es die Ausweichadresse.
 - Das Favicon (`app/icon.svg`) ist ein neutrales Hauszeichen in den Seitenfarben. Ein Logo von Hygge Homes fehlt.
 - Wortmarke in der Kopfzeile ist reiner Text. Ein Logo kann sie später ersetzen.
-- Sitemap und robots.txt fehlen bewusst, solange die Seite nicht indexiert werden soll. Sie folgen zusammen mit der kanonischen Adresse im Livegang-PR.
+- Sitemap und robots.txt gibt es seit PR #7. Freigegeben ist nur Production bei Vercel, Vorschau und lokale Builds sind ausgeschlossen.
+- Der Prüfbericht der Vorprüfung (Bildgrößen, Build-Größe, Barrierefreiheit) steht noch aus.
 - `docs/PROJEKTSTATUS.md` und `CLAUDE.md` liegen seit PR #7 im Repository. Vorher gab es beide nicht. `AGENTS.md` und `CLAUDE.md` verweisen auf PROJEKTSTATUS.

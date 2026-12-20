@@ -1,6 +1,6 @@
 # PROJEKTSTATUS Mentoring by Anna & Thilo
 
-Stand: 20. Dezember 2026, nach Session 4 (Domain verbunden, Vercel-Einstellungen, MAIL_CC bestätigt). Im Repo abgelegt mit PR #7.
+Stand: 20. Dezember 2026, nach Session 4 (Domain verbunden, Vercel-Einstellungen, MAIL_CC bestätigt) und nach PR #7 (Dokumentation im Repo, Vorschaubild für geteilte Links, Freigabe für Suchmaschinen).
 
 ## 1. Zweck und Nutzung dieses Dokuments
 
@@ -16,11 +16,12 @@ Hinweis: Session 1 bis 4 liefen als Incognito-Chat ohne Gedächtnis. Alles Wisse
 
 Zu Beginn der nächsten Session zuerst prüfen:
 
-- Ist PR #7 gemerged? Erst damit liegt diese Fassung auf main.
+- Ist PR #7 gemerged? Erst damit liegt diese Fassung auf main, und erst damit ist die Seite in Production für Suchmaschinen freigegeben.
+- Nach dem Merge: Sind robots und Sitemap im Browser geprüft (Abschnitt 10)?
 - Ist Vercel Pro abgeschlossen?
 - Gibt es neues Feedback von Thilo?
 - Hat Thilo beantwortet, ob die Partner-Calls enthalten sind?
-- Ist die Vorprüfung gelaufen, gibt es einen Livegang-PR?
+- Ist der Prüfbericht der Vorprüfung gelaufen (Bildgrößen, Build-Größe, Barrierefreiheit)? Vorschaubild und Freigabe für Suchmaschinen sind mit PR #7 umgesetzt.
 - Liegen bessere Dateien für das Logo von Mertens Schabow und das Foto von GoLet vor?
 - Liegen Teilnehmerstimmen vor, und in welcher Form (Text, Foto, Video)?
 
@@ -55,7 +56,7 @@ Stellen mit [eintragen] oder [prüfen] sind vom Owner zu ergänzen.
 | Datenhaltung | Keine Datenbank. Anfragen gehen nur per E-Mail raus. |
 | Absicherung | Kopie jeder Anfrage an ein zweites Postfach (MAIL_CC). Die Datenschutzerklärung nennt diese Kopie, MAIL_CC muss deshalb gesetzt sein. Gesetzt und bestätigt (20. Dezember 2026, laut Owner). |
 | Hosting | Vercel, Plan Hobby. Hobby ist laut Vercel für nicht kommerzielle Nutzung gedacht. Vercel Pro ist nicht abgeschlossen und vom Owner zurückgestellt (Stand 20. Dezember 2026). Der Punkt bleibt offen, weil die Seite unter eigener Domain erreichbar ist. |
-| Domain | hygge-homes-academy.de, bei Strato. Hauptadresse ist [www.hygge-homes-academy.de](https://www.hygge-homes-academy.de), die Adresse ohne www leitet dorthin weiter. Seit 20. Dezember 2026 verbunden. |
+| Domain | hygge-homes-academy.de, bei Strato. Hauptadresse ist [www.hygge-homes-academy.de](https://www.hygge-homes-academy.de), die Adresse ohne www leitet dorthin weiter. Seit 20. Dezember 2026 verbunden. Die Hauptadresse steht im Code einmal, als `HAUPTADRESSE` in `content/site.ts`, und ist kanonische Adresse und Basis aller Metadaten. |
 | Kalkulationstool | Wird nicht verlinkt. Im Beispielpaket erwähnt als "Zugang zu unserer Objektanalyse im vereinbarten Umfang". |
 | Früheres Coaching | Kein Hinweis darauf. Aussagen des damaligen Coaches werden nicht verwendet. |
 | Einkommensaussagen | Keine Zahlen. Stattdessen: "Jede Wohnung und jeder Standort ist anders. Was sich rechnet, prüfen wir für dein Objekt im Detail." |
@@ -64,7 +65,7 @@ Stellen mit [eintragen] oder [prüfen] sind vom Owner zu ergänzen.
 | Familie | Nur "Familie", keine Details zu den Kindern, auch nicht zur Kinderbetreuung aus der Broschüre. |
 | Rechtliches | Impressum und Datenschutz sind von Thilo freigegeben (Quelle `docs/rechtstexte/`), einschließlich der dritten Zeile im Bildnachweis. Keine Rechtsberatung aus dem Chat. Das Mentoring ist keine Rechts- oder Steuerberatung, das steht auf der Seite. |
 | Datenschutz-Ansprechpartner | Thilo Westerwiede. Bewusst nicht als "Datenschutzbeauftragter" bezeichnet, weil ein Gesellschafter sich nicht selbst kontrollieren kann. |
-| Indexierung | `ALLOW_INDEXING = false` bis zum Livegang. Die Domain ist verbunden, die Seite ist aber noch nicht für Suchmaschinen freigegeben. |
+| Indexierung | `ALLOW_INDEXING = true` seit PR #7. Freigegeben ist nur das Production-Deployment bei Vercel. Vorschau-Deployments und lokale Builds tragen noindex, ihre robots.txt sperrt alles. Impressum und Datenschutz bleiben erreichbar, tragen aber immer noindex und stehen nicht in der Sitemap. Wirksam wird die Freigabe mit dem Merge von PR #7. |
 | Ultracode | Für die laufende Arbeit nicht einschalten. Allenfalls einmalig vor dem Livegang. |
 
 ## 3. Inhalte und Positionierung
@@ -207,7 +208,7 @@ Quelle: Shooting vom 10. September 2026, Wohnungsfotos von hygge-homes.de, Fotos
 | Zielname | Einsatz |
 | --- | --- |
 | `hero-heide.jpg` | Einstieg |
-| `anna-thilo-bank.jpg` | Über uns, Hauptbild |
+| `anna-thilo-bank.jpg` | Über uns, Hauptbild. Quelle des Vorschaubilds für geteilte Links |
 | `anna-portrait.jpg` | Rollenkarte Anna |
 | `thilo-portrait.jpg` | Rollenkarte Thilo |
 | `anna-thilo-laptop.jpg` | Inhalte |
@@ -219,6 +220,13 @@ Quelle: Shooting vom 10. September 2026, Wohnungsfotos von hygge-homes.de, Fotos
 | `partner-mertens-schabow.webp` | Partnerkarte Mertens Schabow, Teamfoto |
 | `logo-golet.png` | Partnerkarte GoLet, Logo |
 | `logo-mertens-schabow.jpeg` | Partnerkarte Mertens Schabow, Logo |
+
+### Vorschaubild für geteilte Links
+
+- `app/opengraph-image.jpg` und `app/twitter-image.jpg`: 1200 mal 630 Pixel, Ausschnitt aus `anna-thilo-bank.jpg` (volle Breite, oben 30 Pixel weg). Beide Gesichter liegen vollständig im Bild. Die Bank ist im Ausschnitt nicht mehr zu sehen.
+- Eingebunden über die Metadaten-Konventionen des App Routers, keine neue Abhängigkeit. `npm run vorschaubild` erzeugt das Bild neu (`scripts/vorschaubild.mjs`).
+- Alt-Text: "Anna und Thilo stehen nebeneinander zwischen Birken und lächeln in die Kamera". Er steht in `content/site.ts` (`meta.vorschaubildAlt`) und in den beiden Dateien `*.alt.txt`, ein Test hält sie gleich.
+- Die Bildadresse ist absolut und liegt auf der Hauptadresse, auch in der Vorschau. Vor dem Merge von PR #7 liefert die Hauptadresse das Bild noch nicht aus.
 
 ### Partnerbilder
 
@@ -252,10 +260,12 @@ Keine Geheimnisse in diesem Dokument. Passwörter liegen nur in Vercel und Strat
 ### Struktur
 
 - `app/` mit Startseite, `/impressum`, `/datenschutz`, Route `POST /api/anfrage`
-- `content/site.ts`: alle Texte, Konstante `STAND`, Schalter `SHOW_PLACEHOLDER_MARKS` (false), `ALLOW_INDEXING` (false), `CONTACT_EMAIL`, Typ `BildName` (mit `partnerGolet`, `partnerMertensSchabow`, `logoGolet`, `logoMertensSchabow`)
+- `content/site.ts`: alle Texte, Konstante `STAND`, Schalter `SHOW_PLACEHOLDER_MARKS` (false), `ALLOW_INDEXING` (true), `CONTACT_EMAIL`, `HAUPTADRESSE`, Typ `BildName` (mit `partnerGolet`, `partnerMertensSchabow`, `logoGolet`, `logoMertensSchabow`)
+- `lib/indexierung.ts` (Freigabe nur in Production, robots, Sitemap), `lib/metadaten.ts` (kanonische Adresse, robots, Angaben für geteilte Links), `lib/site-url.ts` (Hauptadresse als Basis, `SITE_URL` als optionale Überschreibung)
+- `app/robots.ts`, `app/sitemap.ts`, `app/opengraph-image.jpg`, `app/twitter-image.jpg`
 - `docs/rechtstexte/impressum.md` und `datenschutz.md`: freigegebene Fassungen. Ein Test vergleicht sie Zeichen für Zeichen mit den Seiten. Änderungen an den Rechtstexten laufen immer über diese Dateien.
 - `docs/PROJEKTSTATUS.md`: abgelegt mit PR #7. Vorher lag die Datei nicht im Repo. `CLAUDE.md` mit Verweisen auf `AGENTS.md` und PROJEKTSTATUS: angelegt mit PR #7. `AGENTS.md` verweist ebenfalls auf dieses Dokument.
-- `tests/`: sieben Testdateien sichern die Regeln ab, die Inhaltsregeln stehen in `tests/inhalt.test.ts`. Stand nach PR #6: 71 Tests grün.
+- `tests/`: zehn Testdateien sichern die Regeln ab, die Inhaltsregeln stehen in `tests/inhalt.test.ts`. Stand nach PR #6: 71 Tests in sieben Dateien. Stand nach PR #7: 87 Tests grün.
 - `lib/anfrage.ts` (Validierung), `lib/selbsttest.ts` (Bewertung)
 - `AGENTS.md`, `CLAUDE.md`, `ROADMAP.md` und README
 
@@ -270,6 +280,11 @@ Keine Geheimnisse in diesem Dokument. Passwörter liegen nur in Vercel und Strat
 - Schritt 3 des Ablaufs entspricht dem Wortlaut
 - Beide Partnerkarten haben `bild`, `logo` und `bildzeile`
 - Rechtstexte zeichengleich mit `docs/rechtstexte/`
+- Kanonische Adresse der Startseite entspricht der Hauptadresse
+- robots gibt nur in Production frei und sperrt in Vorschau und lokal
+- Sitemap enthält nur Adressen auf der Hauptadresse, ohne Impressum und Datenschutz
+- Impressum und Datenschutz tragen immer noindex
+- Vorschaubild ist 1200 mal 630 Pixel groß, Alt-Text stimmt mit `content/site.ts` überein
 
 ### GitHub
 
@@ -279,14 +294,15 @@ Keine Geheimnisse in diesem Dokument. Passwörter liegen nur in Vercel und Strat
 - PR #4: Rechtstexte final, Node 22.x, gemerged
 - PR #5: Zahlen, Partner, Datenschutz Abschnitt 6, Bildtausch, gemerged
 - PR #6: Drittes Feedback und Erweiterung (Einstieg, Partner-Calls neutral, Frage zur Zeit, Fotos und Logos der Partner, Bildnachweis). Gemerged am 23. November 2026.
-- PR #7: Dokumentation. Legt `docs/PROJEKTSTATUS.md` und `CLAUDE.md` im Repo ab und gleicht `ROADMAP.md` und README ab. Einen früheren Doku-PR gab es nicht. Stand: offen, Merge macht der Owner.
+- PR #7: Dokumentation, Vorschaubild und Livegang. Legt `docs/PROJEKTSTATUS.md` und `CLAUDE.md` im Repo ab, gleicht `ROADMAP.md` und README ab, ergänzt das Vorschaubild für geteilte Links und gibt die Seite in Production für Suchmaschinen frei (kanonische Adresse, robots, Sitemap). Einen früheren Doku-PR gab es nicht. Stand: offen, Merge macht der Owner.
 - In der Historie von PR #6 steht eine Zwischenfassung (Partner-Calls als Teil des Mentorings). Sie ist im Endstand vollständig ersetzt.
 
 ### Vercel
 
 - Team voozaatracking's projects, Projekt mentoring-by-anna-und-thilo, Plan Hobby. Vercel Pro: offen, vom Owner zurückgestellt.
 - Production: https://www.hygge-homes-academy.de. Die Adresse ohne www leitet dorthin weiter. Adresse auf vercel.app: [eintragen]
-- Production ist öffentlich erreichbar, auch ohne Indexierung. Ein Merge auf main veröffentlicht den Stand dort.
+- Production ist öffentlich erreichbar. Ein Merge auf main veröffentlicht den Stand dort. Mit dem Merge von PR #7 ist Production für Suchmaschinen freigegeben.
+- Für die Freigabe zählt die Systemvariable `VERCEL_ENV` von Vercel: nur bei `production` gibt die Seite frei. Die Production ist auch unter ihrer Adresse auf vercel.app erreichbar. Dort gilt dieselbe kanonische Adresse, sie zeigt auf die Hauptadresse.
 - Functions-Region: fra1 (laut Owner am 20. Dezember 2026 gesetzt). Vorher lief `/api/anfrage` in iad1 (Washington), dem Standard für neue Projekte. Auf Hobby ist nur eine Region möglich.
 - Node.js-Version in den Projekteinstellungen: 22.x (laut Owner gesetzt)
 - Die Einstellung "Custom Domain Suffix" (kostenpflichtiger Zusatz) wird nicht gebraucht. Sie ändert nur die Endung der Vorschau-Adressen.
@@ -320,6 +336,7 @@ Keine Geheimnisse in diesem Dokument. Passwörter liegen nur in Vercel und Strat
 | `SMTP_PASS` | nur in Vercel |
 | `MAIL_TO` | Production: thilo@hygge-homes.de. Preview: eigene Testadresse. |
 | `MAIL_CC` | Für Production gesetzt und vom Owner als korrekt bestätigt (20. Dezember 2026). Zuletzt dokumentierter Wert: portal@hygge-homes.de |
+| `SITE_URL` | Optional. Überschreibt die Hauptadresse aus dem Code. Für den Betrieb nicht nötig. Ob die Variable in Vercel gesetzt ist, lässt sich aus dem Repo nicht sehen: [prüfen]. Ist sie gesetzt, muss sie https://www.hygge-homes-academy.de lauten oder gelöscht werden. |
 
 Änderungen an Variablen greifen erst nach einem neuen Deployment (Redeploy oder nächster Merge). Der Redeploy nach den Änderungen vom 20. Dezember 2026 ist erfolgt (laut Owner).
 
@@ -346,7 +363,18 @@ Testanfrage auf Production: Mails kommen an, bei Thilo und im zweiten Postfach (
 - PRs nicht beobachten. Merge macht der Owner.
 - Dieses Dokument vor jeder Aufgabe lesen und mit jedem PR fortschreiben.
 
-## 8. Stand nach Session 4
+## 8. Stand nach Session 4 und PR #7
+
+### Erledigt mit PR #7 (20. Dezember 2026, Claude Code)
+
+- `docs/PROJEKTSTATUS.md` und `CLAUDE.md` im Repo abgelegt, `AGENTS.md` verweist darauf, `ROADMAP.md` und README abgeglichen
+- Vorschaubild für geteilte Links: 1200 mal 630 aus `anna-thilo-bank.jpg`, für Open Graph und Twitter, mit Alt-Text
+- Freigabe für Suchmaschinen: `ALLOW_INDEXING` auf true, wirksam nur in Production
+- Kanonische Adresse und Metadaten-Basis auf https://www.hygge-homes-academy.de, als Standardwert im Code
+- robots und Sitemap: Freigabe nur in Production, Sitemap nur mit der Startseite
+- Impressum und Datenschutz: erreichbar, mit noindex, nicht in der Sitemap
+- Mit drei getrennten Builds geprüft (lokal, Vorschau, Production). 87 Tests grün.
+- Nicht umgesetzt: der Prüfbericht der Vorprüfung (Bildgrößen, Build-Größe, Barrierefreiheit). Er war nicht Teil des Auftrags.
 
 ### Erledigt in Session 4 (20. Dezember 2026, Owner-Schritte, kein Code)
 
@@ -399,6 +427,8 @@ Testanfrage auf Production: Mails kommen an, bei Thilo und im zweiten Postfach (
 - Gesprochene Inhalte in Videos fängt kein Test ab. Preise, Einkommenszahlen und Versprechen vor dem Einsetzen anhören.
 - Claude Docs lassen sich in einem Incognito-Chat nicht anlegen. Die Dokumentation läuft deshalb über das Repo und über kopierten Text.
 - Eine Angabe "liegt im Repo" im Chat ersetzt nicht den Blick ins Repo. Die Dokumentation lag bis PR #7 nur als kopierter Text vor.
+- Auch Vorschau-Deployments bauen mit `NODE_ENV=production`. Für die Freigabe an Suchmaschinen zählt deshalb `VERCEL_ENV`, nicht `NODE_ENV`.
+- Die Freigabe wird beim Build festgelegt. Ein Vorschau-Deployment, das in Vercel ohne neuen Build zu Production befördert wird, trägt weiter noindex. Der normale Weg über den Merge auf main baut neu.
 
 ## 9. Offene Punkte bei Thilo
 
@@ -413,44 +443,46 @@ Testanfrage auf Production: Mails kommen an, bei Thilo und im zweiten Postfach (
 
 ## 10. Offene Owner-Schritte
 
-Reihenfolge bis zum Livegang:
+Der Livegang für Suchmaschinen geschieht mit dem Merge von PR #7. Reihenfolge der offenen Schritte:
 
 1. Vercel Pro abschließen. Vom Owner zurückgestellt (Stand 20. Dezember 2026), bleibt offen. Grund: Hobby ist laut Vercel auf nicht kommerzielle, private Nutzung beschränkt, und die Verkaufsseite ist unter eigener Domain erreichbar. Der Plan gilt für das ganze Team.
-2. PR #7 prüfen und mergen. Er legt dieses Dokument im Repo ab.
+2. PR #7 prüfen und mergen. Er legt dieses Dokument im Repo ab und gibt die Seite für Suchmaschinen frei. Vor dem Merge die Vorschau ansehen.
 3. Antwortadresse einer Testanfrage prüfen, falls noch nicht geschehen: Antwortet man auf die Mail, geht sie an den Anfragenden.
 4. Schreibweise "Johannes Leutgeb, Geschäftsführer" gegen das Impressum von GoLet prüfen, falls noch nicht geschehen.
-5. Vorprüfung durch Claude Code laufen lassen (Prompt in Abschnitt 13), Bericht lesen, Auffälligkeiten entscheiden.
-6. Entscheiden: Logo von Mertens Schabow tauschen oder beide Logos entfernen.
-7. Livegang-PR von Claude Code erstellen lassen (Prompt in Abschnitt 13), Vorschau prüfen, mergen.
-8. Nach dem Livegang: Testanfrage über die Domain, robots und Sitemap im Browser aufrufen. Optional die Domain in der Google Search Console anmelden.
+5. Prüfbericht der Vorprüfung durch Claude Code laufen lassen (Bildgrößen, Build-Größe, Barrierefreiheit), Bericht lesen, Auffälligkeiten entscheiden. Das Vorschaubild ist mit PR #7 erledigt.
+6. Entscheiden: Logo von Mertens Schabow tauschen oder beide Logos entfernen. Diese Entscheidung war für die Zeit vor dem Livegang vorgesehen und ist noch offen.
+7. Nach dem Merge von PR #7: Testanfrage über die Domain senden. Im Browser https://www.hygge-homes-academy.de/robots.txt und https://www.hygge-homes-academy.de/sitemap.xml aufrufen. Die robots.txt muss "Allow: /" und die Zeile zur Sitemap zeigen. Ein geteilter Link muss das Vorschaubild zeigen. Optional die Domain in der Google Search Console anmelden und die Sitemap einreichen.
+8. In Vercel prüfen, ob die Variable `SITE_URL` gesetzt ist. Sie wird nicht gebraucht. Ist sie gesetzt, muss sie https://www.hygge-homes-academy.de lauten oder gelöscht werden.
 
 ## 11. Offene Punkte für Claude Code
 
-1. Vorprüfung vor dem Livegang: Vorschaubild für geteilte Links (1200 mal 630) und Prüfbericht zu Bildgrößen, Build-Größe und Barrierefreiheit.
-2. Livegang: Indexierung, Sitemap, robots, kanonische Adresse https://www.hygge-homes-academy.de.
-3. Partnerbilder tauschen, sobald bessere Dateien vorliegen.
-4. Teilnehmerstimmen einsetzen, sobald sie vorliegen. Vorher im Chat entscheiden, ob mit Foto oder Video, und den Prompt anpassen.
-5. Optional: Zeitleiste bei 768 Pixel an die Bildhöhe angleichen.
-6. Optional: zweite Bildreihe mit Reservebildern.
+1. Prüfbericht vor oder kurz nach dem Livegang: Bildgrößen, Build-Größe und Barrierefreiheit.
+2. Partnerbilder tauschen, sobald bessere Dateien vorliegen.
+3. Teilnehmerstimmen einsetzen, sobald sie vorliegen. Vorher im Chat entscheiden, ob mit Foto oder Video, und den Prompt anpassen.
+4. Optional: Zeitleiste bei 768 Pixel an die Bildhöhe angleichen.
+5. Optional: zweite Bildreihe mit Reservebildern.
 
-Erledigt mit PR #7: PROJEKTSTATUS ins Repo übernommen, `ROADMAP.md` und README abgeglichen.
+Erledigt mit PR #7: PROJEKTSTATUS ins Repo übernommen, `ROADMAP.md` und README abgeglichen, Vorschaubild für geteilte Links, Livegang (Indexierung, Sitemap, robots, kanonische Adresse https://www.hygge-homes-academy.de).
 
 ## 12. Kontext-Prompt für die nächste Chat-Session
 
 Als erste Nachricht in einen neuen Chat einfügen, dieses Dokument anhängen.
 
-> Kontext: Ich baue die Website "Mentoring by Anna & Thilo" für Hygge Homes (Betreiber Westerwiede & Westerwiede GbR). Onepager mit Anfrageformular, Next.js 16 auf Vercel, Repo voozaatracking/Mentoring-by-Anna-und-Thilo, Mailversand über Strato-SMTP an thilo@hygge-homes.de mit Kopie an ein zweites Postfach, keine Datenbank. Umsetzung läuft über Claude Code, du planst, entscheidest mit mir und formulierst die Prompts. Die vollständige Dokumentation hängt an (PROJEKTSTATUS, Stand 20. Dezember 2026). Lies sie zuerst, besonders Abschnitt 1 (Prüfpunkte), 2 (Grundentscheidungen), 3 (Inhalte und Wortlaute), 9 bis 11 (offene Punkte).
+> Kontext: Ich baue die Website "Mentoring by Anna & Thilo" für Hygge Homes (Betreiber Westerwiede & Westerwiede GbR). Onepager mit Anfrageformular, Next.js 16 auf Vercel, Repo voozaatracking/Mentoring-by-Anna-und-Thilo, Mailversand über Strato-SMTP an thilo@hygge-homes.de mit Kopie an ein zweites Postfach, keine Datenbank. Umsetzung läuft über Claude Code, du planst, entscheidest mit mir und formulierst die Prompts. Die vollständige Dokumentation hängt an (PROJEKTSTATUS, Stand 20. Dezember 2026 nach PR #7, im Repo unter docs/PROJEKTSTATUS.md). Lies sie zuerst, besonders Abschnitt 1 (Prüfpunkte), 2 (Grundentscheidungen), 3 (Inhalte und Wortlaute), 9 bis 11 (offene Punkte).
 >
-> Stand: Die Seite ist inhaltlich fertig und unter https://www.hygge-homes-academy.de erreichbar. Sie ist noch nicht für Suchmaschinen freigegeben. Functions-Region fra1, MAIL_CC gesetzt, Anfragen kommen an. Offen sind Vercel Pro, die Vorprüfung, der Livegang-PR, die Antwort von Thilo zu den Partner-Calls, bessere Partnerbilder und Teilnehmerstimmen.
+> Stand: Die Seite ist inhaltlich fertig und unter https://www.hygge-homes-academy.de erreichbar. PR #7 legt die Dokumentation im Repo ab, ergänzt ein Vorschaubild für geteilte Links und gibt die Seite in Production für Suchmaschinen frei (kanonische Adresse, robots, Sitemap). Die Freigabe gilt, sobald PR #7 gemerged ist. Functions-Region fra1, MAIL_CC gesetzt, Anfragen kommen an. Offen sind Vercel Pro (zurückgestellt), die Schritte nach dem Merge (robots, Sitemap, Vorschaubild prüfen), der Prüfbericht der Vorprüfung, die Entscheidung zu den Partnerlogos, die Antwort von Thilo zu den Partner-Calls, bessere Partnerbilder und Teilnehmerstimmen.
 >
-> Aktueller Stand von mir: [hier eintragen: Vercel Pro ja/nein, Status-PR gemerged ja/nein, Vorprüfung gelaufen ja/nein, neues Feedback von Thilo ja/nein].
+> Aktueller Stand von mir: [hier eintragen: Vercel Pro ja/nein, PR #7 gemerged ja/nein, robots und Sitemap geprüft ja/nein, Prüfbericht gelaufen ja/nein, neues Feedback von Thilo ja/nein].
 >
 > Arbeitsweise: Deutsch, direkt, kein Loben, kritisches Feedback, Stichpunkte mit Zwischenüberschriften, keine Gedankenstriche, keine Emojis, kurze Zusammenfassung am Ende. Bei Owner-Schritten in Vercel, GitHub oder Strato Schritt für Schritt mit genauem Klickweg. Prompts für Claude Code immer als Codeblock, so präzise, dass er ohne Rückfragen starten kann. Merge mache ich. Keine Rechtsberatung. Ton der Seite: ehrlich, kein passives Einkommen, kein Preis, keine feste Dauer, du-Ansprache.
 >
-> Erste Aufgabe heute: [hier eintragen, zum Beispiel "Feedback von Thilo einarbeiten", "Vorprüfung", "Livegang vorbereiten", "Teilnehmerstimmen einsetzen"].
+> Erste Aufgabe heute: [hier eintragen, zum Beispiel "Feedback von Thilo einarbeiten", "Prüfbericht", "Partnerbilder tauschen", "Teilnehmerstimmen einsetzen"].
 
 ## 13. Prompts für Claude Code
 
-Dieser Abschnitt lag der am 20. Dezember 2026 übergebenen Fassung nicht bei. Der übergebene Text endete nach Abschnitt 12. Die Prompts für Vorprüfung und Livegang, auf die Abschnitt 10 verweist, stehen deshalb nicht im Repo und sind vom Owner aus dem Chat nachzutragen: [eintragen]
+Dieser Abschnitt lag der am 20. Dezember 2026 übergebenen Fassung nicht bei. Der übergebene Text endete nach Abschnitt 12. Die Prompts stehen deshalb nicht im Repo.
+
+- Prompt für den Livegang: nicht mehr nötig, mit PR #7 umgesetzt.
+- Prompt für die Vorprüfung: Das Vorschaubild ist mit PR #7 umgesetzt. Offen ist der Prüfbericht. Den Prompt dafür trägt der Owner aus dem Chat nach: [eintragen]
 
 Die Vorlage "Fortgeschriebene Fassung ins Repo übernehmen" entfällt. Das Dokument liegt mit PR #7 im Repo.

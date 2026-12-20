@@ -2,7 +2,7 @@
 
 Verkaufsseite für das Mentoring von Hygge Homes. Ein Onepager mit zwei Rechtsseiten und einem Anfrageformular, das per E-Mail versendet.
 
-Stand: Die Seite ist unter https://www.hygge-homes-academy.de erreichbar (seit 20. Dezember 2026). Drittes Feedback von Thilo eingearbeitet, Zahlen auf Stand November 2026, Rechtstexte final. Es gibt keine Platzhalter mehr.
+Stand: Die Seite ist unter https://www.hygge-homes-academy.de erreichbar (seit 20. Dezember 2026) und in Production für Suchmaschinen freigegeben (seit PR #7). Drittes Feedback von Thilo eingearbeitet, Zahlen auf Stand November 2026, Rechtstexte final. Es gibt keine Platzhalter mehr.
 
 Die vollständige Projektdokumentation steht in [docs/PROJEKTSTATUS.md](docs/PROJEKTSTATUS.md). Sie ist führend. [ROADMAP.md](ROADMAP.md) ist die Kurzfassung der offenen Punkte.
 
