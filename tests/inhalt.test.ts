@@ -252,9 +252,11 @@ describe("Inhalte in content/site.ts", () => {
     );
   });
 
-  it("setzen die Schalter: keine Platzhalter, keine Indexierung", () => {
+  it("setzen die Schalter: keine Platzhalter, Indexierung freigegeben", () => {
     expect(inhalt.SHOW_PLACEHOLDER_MARKS).toBe(false);
-    expect(inhalt.ALLOW_INDEXING).toBe(false);
+    // Seit dem Livegang true. Freigegeben ist trotzdem nur Production,
+    // siehe tests/indexierung.test.ts.
+    expect(inhalt.ALLOW_INDEXING).toBe(true);
     expect(inhalt.CONTACT_EMAIL).toBe("info@hygge-homes.de");
   });
 

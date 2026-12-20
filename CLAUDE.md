@@ -1,0 +1,2 @@
+@AGENTS.md
+@docs/PROJEKTSTATUS.md

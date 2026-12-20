@@ -3,16 +3,8 @@ import localFont from "next/font/local";
 import "./globals.css";
 import { Fusszeile } from "@/components/Fusszeile";
 import { Kopfzeile } from "@/components/Kopfzeile";
-import {
-  ALLOW_INDEXING,
-  SITE_NAME,
-  bilder,
-  kopfzeile,
-  meta,
-  ui,
-} from "@/content/site";
-import { bildDateien } from "@/lib/bilder.generated";
-import { siteUrl } from "@/lib/site-url";
+import { kopfzeile, ui } from "@/content/site";
+import { grundMetadaten } from "@/lib/metadaten";
 
 /*
  * Schriften lokal als variable WOFF2 (Subset Latin, SIL Open Font License,
@@ -33,43 +25,15 @@ const jost = localFont({
 });
 
 /*
- * Open-Graph-Bild aus dem Einstiegsbild, über die Bildoptimierung auf
- * 1200px Breite verkleinert. Fehlt das Einstiegsbild, entfällt die Angabe.
+ * Vorschaubild für geteilte Links: app/opengraph-image.jpg und
+ * app/twitter-image.jpg mit den Alt-Texten in *.alt.txt. Next bindet die
+ * Dateien über die Metadaten-Konventionen des App Routers ein. Die Adresse
+ * des Bilds ist absolut und liegt auf der Hauptadresse (metadataBase).
+ *
+ * Titel, Beschreibung, robots und die Angaben für geteilte Links kommen aus
+ * lib/metadaten.ts. Freigabe für Suchmaschinen nur in Production.
  */
-const heroDatei = bildDateien[bilder.hero.datei];
-const ogBilder = heroDatei
-  ? [
-      {
-        url: `/_next/image?url=${encodeURIComponent(heroDatei.src)}&w=1200&q=75`,
-        width: 1200,
-        height: Math.round((1200 * heroDatei.height) / heroDatei.width),
-        alt: bilder.hero.alt,
-      },
-    ]
-  : undefined;
-
-export const metadata: Metadata = {
-  metadataBase: siteUrl(),
-  title: meta.titel,
-  description: meta.beschreibung,
-  robots: ALLOW_INDEXING
-    ? { index: true, follow: true }
-    : { index: false, follow: false },
-  openGraph: {
-    type: "website",
-    locale: "de_DE",
-    siteName: SITE_NAME,
-    title: meta.titel,
-    description: meta.beschreibung,
-    images: ogBilder,
-  },
-  twitter: {
-    card: ogBilder ? "summary_large_image" : "summary",
-    title: meta.titel,
-    description: meta.beschreibung,
-    images: ogBilder,
-  },
-};
+export const metadata: Metadata = grundMetadaten();
 
 export const viewport: Viewport = {
   colorScheme: "light",

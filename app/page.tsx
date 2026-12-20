@@ -10,6 +10,9 @@ import { SelbsttestAbschnitt } from "@/components/abschnitte/SelbsttestAbschnitt
 import { UeberUns } from "@/components/abschnitte/UeberUns";
 import { Zahlen } from "@/components/abschnitte/Zahlen";
 import { ScrollEinblenden } from "@/components/effekte/ScrollEinblenden";
+import { startseiteMetadaten } from "@/lib/metadaten";
+
+export const metadata = startseiteMetadaten();
 
 /* Onepager. Die Abschnitte wechseln zwischen --bg und --soft. */
 export default function Startseite() {
