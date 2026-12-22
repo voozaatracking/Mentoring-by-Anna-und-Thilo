@@ -116,7 +116,7 @@ Diese Punkte sind entschieden. Tests in `tests/inhalt.test.ts` schützen sie.
 - Das Mentoring läuft über persönliche 1:1-Calls. Gruppencalls werden auf der Seite nicht erwähnt, das Wort „Gruppe“ auch nicht.
 - Die Seite sagt, dass es Calls mit den Partnern gibt. Sie sagt nicht, ob diese enthalten sind. Die Liste „Enthalten“ nennt die Partner nicht. Beratung zum Einzelfall beauftragen Teilnehmer direkt bei den Partnern.
 - Das Wort „Architekt“ erscheint nicht auf der Seite.
-- Drei Partner: GoLet GmbH, Mertens Schabow Steuerberatung und Florian Ehrlich (Versicherungen und Finanzen, ohne Logo und ohne Link).
+- Drei Partner: GoLet GmbH, Mertens Schabow Steuerberatung und Florian Ehrlich (Versicherungen und Finanzen, mit Link, ohne Logo).
 - Fotos, ein Name und Logos der Partner sind erlaubt. Logos Dritter bleiben farblich unverändert, ohne Filter und ohne Umfärben. Sie sind die einzige Ausnahme von der Regel „kein Schwarz“.
 - Keine Stundenangabe, auch nicht in der Frage zur Zeit.
 

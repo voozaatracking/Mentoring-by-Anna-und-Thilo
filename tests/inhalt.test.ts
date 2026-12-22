@@ -150,7 +150,7 @@ describe("Inhalte in content/site.ts", () => {
     expect(enthalten).toEqual([]);
   });
 
-  it("geben allen drei Partnerkarten Bild und Bildzeile, den ersten beiden ein Logo", () => {
+  it("geben allen drei Partnerkarten Bild, Bildzeile und Link, den ersten beiden ein Logo", () => {
     const karten = inhalt.inhalte.partner.karten;
     expect(karten).toHaveLength(3);
     for (const karte of karten) {
@@ -161,10 +161,14 @@ describe("Inhalte in content/site.ts", () => {
     expect(karten.map((karte) => [karte.bild, karte.logo, karte.bildzeile])).toEqual([
       ["partnerGolet", "logoGolet", "Johannes Leutgeb, Geschäftsführer"],
       ["partnerMertensSchabow", "logoMertensSchabow", "Das Team der Kanzlei"],
-      // Dritte Karte bewusst ohne Logo und ohne Link.
+      // Dritte Karte bewusst ohne Logo.
       ["partnerFlorianEhrlich", undefined, "Versicherungen und Finanzen"],
     ]);
-    expect(karten[2].link).toBeUndefined();
+    expect(karten.map((karte) => karte.link?.href)).toEqual([
+      "https://golet.de",
+      "https://mertens-schabow.de",
+      "https://florian-ehrlich.de",
+    ]);
   });
 
   it("enthalten das Wort Architekt nicht", () => {

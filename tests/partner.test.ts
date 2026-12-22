@@ -50,23 +50,25 @@ describe("Partnerblock im Abschnitt Inhalte", () => {
     }
   });
 
-  it("verlinkt die beiden Partner mit Website in neuem Tab mit rel noopener noreferrer", () => {
-    expect(links).toHaveLength(2);
+  it("verlinkt alle drei Partner in neuem Tab mit rel noopener noreferrer", () => {
+    expect(links).toHaveLength(3);
     expect(links[0]).toContain('href="https://golet.de"');
     expect(links[1]).toContain('href="https://mertens-schabow.de"');
+    expect(links[2]).toContain('href="https://florian-ehrlich.de"');
     for (const link of links) {
       expect(link).toContain('target="_blank"');
       expect(link).toContain('rel="noopener noreferrer"');
     }
     expect(html).toContain(">golet.de<");
     expect(html).toContain(">mertens-schabow.de<");
+    expect(html).toContain(">florian-ehrlich.de<");
   });
 
   it("nutzt Links ohne Tracking-Parameter", () => {
     const verweise = inhalte.partner.karten.flatMap((karte) =>
       karte.link ? [karte.link] : [],
     );
-    expect(verweise).toHaveLength(2);
+    expect(verweise).toHaveLength(3);
     for (const verweis of verweise) {
       const ziel = new URL(verweis.href);
       expect(ziel.protocol).toBe("https:");
@@ -95,12 +97,13 @@ describe("Partnerblock im Abschnitt Inhalte", () => {
         text: "Steuerberatung aus Hamburg, unter anderem für Immobilien.",
         link: 'href="https://mertens-schabow.de"',
       },
-      // Dritte Karte ohne Logo und ohne Link.
+      // Dritte Karte ohne Logo.
       {
         foto: 'data-foto="partnerFlorianEhrlich"',
         titel: "Florian Ehrlich",
         bildzeile: "Versicherungen und Finanzen",
         text: "Florian ist auf die Kurzzeitvermietung spezialisiert. Mit ihm klärst du, wie du deine Wohnungen absicherst und welche Wege es bei der Finanzierung gibt. Bei Versicherungen betreut er uns seit 2024 selbst.",
+        link: 'href="https://florian-ehrlich.de"',
       },
     ];
     erwartet.forEach((teile, index) => {
@@ -155,21 +158,27 @@ describe("Partnerblock im Abschnitt Inhalte", () => {
       titel: "Florian Ehrlich",
       bildzeile: "Versicherungen und Finanzen",
       text: "Florian ist auf die Kurzzeitvermietung spezialisiert. Mit ihm klärst du, wie du deine Wohnungen absicherst und welche Wege es bei der Finanzierung gibt. Bei Versicherungen betreut er uns seit 2024 selbst.",
+      link: { label: "florian-ehrlich.de", href: "https://florian-ehrlich.de" },
     });
     expect(bilder.partnerFlorianEhrlich.alt).toBe(
       "Florian Ehrlich, Partner für Versicherungen und Finanzen",
     );
   });
 
-  it("zeigt die Karte von Florian Ehrlich ohne Logo, Link, Kontaktdaten und ohne Aussage zu Calls", () => {
+  it("zeigt die Karte von Florian Ehrlich ohne Logo, mit genau einem Link, ohne Kontaktdaten und ohne Aussage zu Calls", () => {
     const karte = karten[2];
     // Kein Logo und keine leere Logozeile: Die Zeile mit fester Höhe fehlt.
     expect(karte).not.toContain("data-logo");
     expect(karte).not.toContain("h-10");
     expect(karten[0]).toContain("h-10");
     expect(karten[1]).toContain("h-10");
-    // Kein Link, keine Kontaktdaten, keine Bewertungen.
-    expect(karte).not.toMatch(/<a |href=|mailto:|tel:|@|www\.|https?:/);
+    // Genau ein Link, und zwar auf seine Website. Das Foto ist nicht verlinkt.
+    expect([...karte.matchAll(/<a /g)]).toHaveLength(1);
+    expect([...karte.matchAll(/href="([^"]*)"/g)].map((treffer) => treffer[1])).toEqual([
+      "https://florian-ehrlich.de",
+    ]);
+    // Keine Kontaktdaten, keine Bewertungen.
+    expect(karte).not.toMatch(/mailto:|tel:|@|www\.|\+49|Telefon|E-Mail/);
     expect(karte).not.toMatch(/Bewertung|Sterne|Rezension/i);
     // Keine Aussage zu Calls mit ihm.
     expect(karte).not.toMatch(/Call|Video/i);

@@ -27,7 +27,7 @@ Diese Punkte sind entschieden und werden nicht neu diskutiert. Tests in `tests/i
 ## Stand der Inhalte
 
 - **Zahlen, Stand November 2026:** 29 Ferienwohnungen, rund 145 Betten, 6 Standorte. Die Werte stehen einmal in `content/site.ts` (Konstante `STAND`) und fließen in Einstieg, Über uns und den Abschnitt Zahlen. Der sechste Standort wird nicht benannt, die Orte stehen mit „unter anderem“.
-- **Partner ergänzt:** Block „Unsere Partner“ im Abschnitt Inhalte, unter dem Hinweis zur Rechts- und Steuerberatung. GoLet GmbH und Mertens Schabow Steuerberatung mit Foto, Logo, Bildzeile und einfachem Link. Seit PR #9 dritter Partner: Florian Ehrlich, Versicherungen und Finanzen, mit Foto, ohne Logo, ohne Link, ohne Kontaktdaten. Zu Calls mit ihm sagt seine Karte nichts. Keine Aussage zu Vergütung oder Provision.
+- **Partner ergänzt:** Block „Unsere Partner“ im Abschnitt Inhalte, unter dem Hinweis zur Rechts- und Steuerberatung. GoLet GmbH und Mertens Schabow Steuerberatung mit Foto, Logo, Bildzeile und einfachem Link. Seit PR #9 dritter Partner: Florian Ehrlich, Versicherungen und Finanzen, mit Foto und einfachem Link auf florian-ehrlich.de, ohne Logo, ohne weitere Kontaktdaten. Zu Calls mit ihm sagt seine Karte nichts. Keine Aussage zu Vergütung oder Provision.
 - **Calls mit den Partnern (drittes Feedback):** Schritt 3 im Ablauf, der Partnerblock und die Frage zur Rechts- oder Steuerberatung sagen, dass es Calls mit den Partnern gibt. Die Liste „Enthalten“ im Beispielpaket bleibt bei fünf Punkten ohne Partner.
 - **Einstieg und Frage zur Zeit (drittes Feedback):** Die Unterzeile im Einstieg spricht vom Aufbau des Business und vom Wachsen auf 29 Ferienwohnungen. Die Antwort auf „Wie viel Zeit muss ich einplanen?“ verweist auf die individuelle Planung.
 - **Bild getauscht:** `hygge-homes-ruecken.jpg` ist die bearbeitete Fassung (1376 x 768 Pixel, 16:9).
@@ -66,7 +66,7 @@ Final. Die freigegebenen Fassungen liegen unverändert unter `docs/rechtstexte/`
 - Der Hinweis „Entwurf“ und alle Prüfhinweise sind entfernt.
 - Das Kästchen im Formular lautet „Ich habe die Datenschutzerklärung gelesen.“ Es formuliert keine Einwilligung.
 - Änderungen an den Rechtstexten: zuerst die Datei unter `docs/rechtstexte/` freigeben lassen, dann `content/site.ts` nachziehen.
-- Die Datenschutzerklärung nennt in Abschnitt 6 die Links zu den Partnern.
+- Die Datenschutzerklärung nennt in Abschnitt 6 die Links zu GoLet und Mertens Schabow. Der Link auf florian-ehrlich.de (seit PR #9) steht dort noch nicht. Das ist eine offene Rückfrage an Thilo.
 - Das Impressum nennt im Bildnachweis die Fotos und Logos der Partner. Thilo hat auch diese Zeile freigegeben.
 
 ## Suchmaschinen und geteilte Links
@@ -96,7 +96,7 @@ Owner-Schritte:
 - [ ] **Prüfbericht** durch Claude Code laufen lassen (Bildgrößen, Build-Größe, Barrierefreiheit).
 - [ ] **Logos entscheiden.** Logo von Mertens Schabow tauschen oder beide Logos entfernen.
 
-Bei Thilo offen: Antwort zu den Partner-Calls, bessere Partnerbilder, Teilnehmerstimmen. Aus PR #9: Wortlaut der Einleitung im Partnerblock (sie nennt nur Baurecht und Steuern), Bildnachweis im Impressum für das Porträt von Florian Ehrlich, Frage nach einer Vergütung für Empfehlungen.
+Bei Thilo offen: Antwort zu den Partner-Calls, bessere Partnerbilder, Teilnehmerstimmen. Aus PR #9: Wortlaut der Einleitung im Partnerblock (sie nennt nur Baurecht und Steuern), Bildnachweis im Impressum für das Porträt von Florian Ehrlich, Link auf florian-ehrlich.de in der Datenschutzerklärung, Frage nach einer Vergütung für Empfehlungen.
 
 ### Erledigt am 20. Dezember 2026
 

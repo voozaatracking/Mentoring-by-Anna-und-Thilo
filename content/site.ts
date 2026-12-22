@@ -436,9 +436,9 @@ export const inhalte = {
    * zu Vergütung oder Provision. Ein Test prüft, dass zwei bestimmte Wörter
    * nicht auf der Seite stehen (siehe tests/inhalt.test.ts).
    *
-   * Dritte Karte: Florian Ehrlich, ohne Logo, ohne Link, ohne Kontaktdaten.
-   * Die Bildzeile nennt bei ihm den Bereich. Zu Calls mit ihm sagt die
-   * Karte nichts.
+   * Dritte Karte: Florian Ehrlich, ohne Logo, mit einfachem Link auf seine
+   * Website, ohne weitere Kontaktdaten. Die Bildzeile nennt bei ihm den
+   * Bereich. Zu Calls mit ihm sagt die Karte nichts.
    */
   partner: {
     titel: "Unsere Partner",
@@ -465,6 +465,7 @@ export const inhalte = {
         titel: "Florian Ehrlich",
         bildzeile: "Versicherungen und Finanzen",
         text: "Florian ist auf die Kurzzeitvermietung spezialisiert. Mit ihm klärst du, wie du deine Wohnungen absicherst und welche Wege es bei der Finanzierung gibt. Bei Versicherungen betreut er uns seit 2024 selbst.",
+        link: { label: "florian-ehrlich.de", href: "https://florian-ehrlich.de" },
       },
     ] as PartnerKarte[],
     schlusszeile:
