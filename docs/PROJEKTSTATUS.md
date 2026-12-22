@@ -1,6 +1,6 @@
 # PROJEKTSTATUS Mentoring by Anna & Thilo
 
-Stand: 22. Dezember 2026, nach PR #9 (Florian Ehrlich als dritter Partner). Davor: Session 4 (Domain verbunden, Vercel-Einstellungen, MAIL_CC bestätigt), PR #7 (Dokumentation im Repo, Vorschaubild für geteilte Links, Freigabe für Suchmaschinen) und PR #8 (Prompt-Vorlagen in Abschnitt 13), beide gemerged am 20. Dezember 2026.
+Stand: 22. Dezember 2026, nach PR #10 (Besucherzählung über Vercel Web Analytics). Davor: PR #9 (Florian Ehrlich als dritter Partner, gemerged am 22. Dezember 2026), Session 4 (Domain verbunden, Vercel-Einstellungen, MAIL_CC bestätigt), PR #7 (Dokumentation im Repo, Vorschaubild für geteilte Links, Freigabe für Suchmaschinen) und PR #8 (Prompt-Vorlagen in Abschnitt 13), beide gemerged am 20. Dezember 2026.
 
 ## 1. Zweck und Nutzung dieses Dokuments
 
@@ -16,7 +16,7 @@ Hinweis: Session 1 bis 4 liefen als Incognito-Chat ohne Gedächtnis. Alles Wisse
 
 Zu Beginn der nächsten Session zuerst prüfen:
 
-- Ist PR #9 gemerged? Erst damit steht Florian Ehrlich als dritter Partner auf der Seite.
+- Ist PR #10 gemerged und Web Analytics in Vercel eingeschaltet (Abschnitt 10)? Erst mit beidem werden Besuche gezählt.
 - Sind die Rückfragen aus PR #9 beantwortet (Einleitung des Partnerblocks, Bildnachweis im Impressum, Link in der Datenschutzerklärung, Vergütung für Empfehlungen)? Siehe Abschnitt 9.
 - Sind robots, Sitemap und Vorschaubild auf der Domain im Browser geprüft (Abschnitt 10)? PR #7 ist gemerged, die Prüfung auf der echten Domain steht aus.
 - Ist Vercel Pro abgeschlossen?
@@ -55,6 +55,7 @@ Stellen mit [eintragen] oder [prüfen] sind vom Owner zu ergänzen.
 | Partner-Calls | Die Seite sagt, dass es Calls mit den Partnern und Videos von ihnen gibt. Sie sagt nirgends, ob diese enthalten sind. Die Liste "Enthalten" nennt die Partner nicht (Test). Beratung zum Einzelfall beauftragen und bezahlen Teilnehmer direkt bei den Partnern. Zu Calls mit Florian Ehrlich macht seine Karte keine Aussage. Die Einleitung des Partnerblocks und die Schlusszeile sind unverändert und sprechen allgemein von "unseren Partnern", sie schließen ihn damit dem Wortlaut nach ein (Rückfrage aus PR #9). |
 | Freigabe der Partner | GoLet und Mertens Schabow haben Fotos, Name und Logos freigegeben (Stand 23. November 2026, laut Owner). Der Bildnachweis im Impressum sagt "Nutzung mit Freigabe". Die Freigaben schriftlich aufbewahren. Neue Bilder der Partner brauchen eine neue Freigabe. Florian Ehrlich: Nennung, Text und Foto sind freigegeben (Stand 22. Dezember 2026, laut Owner). Das Logo hat der Owner am selben Tag nachgereicht, eine ausdrückliche Freigabe für das Logo ist nicht dokumentiert: [prüfen] Der Bildnachweis im Impressum nennt ihn nicht, und die Datenschutzerklärung nennt den Link auf seine Website nicht (Rückfragen aus PR #9). |
 | Datenhaltung | Keine Datenbank. Anfragen gehen nur per E-Mail raus. |
+| Besucherzählung | Seit PR #10 über Vercel Web Analytics, entschieden vom Owner mit Thilo am 22. Dezember 2026. Nur in Production, ohne Cookies, ohne eigene Ereignisse, ohne Kennung für Besucher. Kein Speed Insights, kein weiteres Messwerkzeug. Die frühere Regel "kein Tracking" ist damit auf "kein Werbe-Tracking, keine Cookies" geändert. Die Datenschutzerklärung beschreibt die Zählung in Abschnitt 4. Gezählt wird erst, wenn der Owner Web Analytics in Vercel einschaltet. |
 | Absicherung | Kopie jeder Anfrage an ein zweites Postfach (MAIL_CC). Die Datenschutzerklärung nennt diese Kopie, MAIL_CC muss deshalb gesetzt sein. Gesetzt und bestätigt (20. Dezember 2026, laut Owner). |
 | Hosting | Vercel, Plan Hobby. Hobby ist laut Vercel für nicht kommerzielle Nutzung gedacht. Vercel Pro ist nicht abgeschlossen und vom Owner zurückgestellt (Stand 20. Dezember 2026). Der Punkt bleibt offen, weil die Seite unter eigener Domain erreichbar ist. |
 | Domain | hygge-homes-academy.de, bei Strato. Hauptadresse ist [www.hygge-homes-academy.de](https://www.hygge-homes-academy.de), die Adresse ohne www leitet dorthin weiter. Seit 20. Dezember 2026 verbunden. Die Hauptadresse steht im Code einmal, als `HAUPTADRESSE` in `content/site.ts`, und ist kanonische Adresse und Basis aller Metadaten. |
@@ -261,8 +262,8 @@ Keine Geheimnisse in diesem Dokument. Passwörter liegen nur in Vercel und Strat
 
 - Next.js 16.4.6 (App Router, Turbopack), React 19, TypeScript, Tailwind CSS 4
 - Node 22: `engines.node` steht auf `22.x`
-- Abhängigkeiten zusätzlich: nodemailer (Laufzeit), vitest (Entwicklung). Sonst nichts ohne Rückfrage.
-- Keine Datenbank, keine Cookies, kein Tracking, keine externen Schriften
+- Abhängigkeiten zusätzlich: nodemailer und @vercel/analytics (Laufzeit, letzteres seit PR #10 mit Zustimmung des Owners), vitest (Entwicklung). Sonst nichts ohne Rückfrage.
+- Keine Datenbank, keine Cookies, kein Werbe-Tracking, keine externen Schriften. Einziges Messwerkzeug ist die Besucherzählung über Vercel Web Analytics (seit PR #10).
 
 ### Struktur
 
@@ -272,7 +273,8 @@ Keine Geheimnisse in diesem Dokument. Passwörter liegen nur in Vercel und Strat
 - `app/robots.ts`, `app/sitemap.ts`, `app/opengraph-image.jpg`, `app/twitter-image.jpg`
 - `docs/rechtstexte/impressum.md` und `datenschutz.md`: freigegebene Fassungen. Ein Test vergleicht sie Zeichen für Zeichen mit den Seiten. Änderungen an den Rechtstexten laufen immer über diese Dateien.
 - `docs/PROJEKTSTATUS.md`: abgelegt mit PR #7. Vorher lag die Datei nicht im Repo. `CLAUDE.md` mit Verweisen auf `AGENTS.md` und PROJEKTSTATUS: angelegt mit PR #7. `AGENTS.md` verweist ebenfalls auf dieses Dokument.
-- `tests/`: zehn Testdateien sichern die Regeln ab, die Inhaltsregeln stehen in `tests/inhalt.test.ts`. Stand nach PR #6: 71 Tests in sieben Dateien. Stand nach PR #7: 87 Tests. Stand nach PR #9: 90 Tests grün.
+- `lib/besucherzaehlung.ts` (Zählung nur in Production) und `components/Besucherzaehlung.tsx` (bindet das Zählskript im Layout ein)
+- `tests/`: elf Testdateien sichern die Regeln ab, die Inhaltsregeln stehen in `tests/inhalt.test.ts`. Stand nach PR #6: 71 Tests in sieben Dateien. Stand nach PR #7: 87 Tests. Stand nach PR #9: 90 Tests. Stand nach PR #10: 97 Tests grün.
 - `lib/anfrage.ts` (Validierung), `lib/selbsttest.ts` (Bewertung)
 - `AGENTS.md`, `CLAUDE.md`, `ROADMAP.md` und README
 
@@ -288,6 +290,7 @@ Keine Geheimnisse in diesem Dokument. Passwörter liegen nur in Vercel und Strat
 - Drei Partnerkarten in fester Reihenfolge, alle mit `bild`, `logo`, `bildzeile` und Link
 - Karte von Florian Ehrlich: Name, Bereich, Text und Alt-Text im Wortlaut, Bilddatei vorhanden und 800 mal 800 Pixel, Logo 40 Pixel hoch in der Logozeile, Logodatei vorhanden, genau ein Link auf https://florian-ehrlich.de, keine Kontaktdaten, keine Aussage zu Calls
 - Rechtstexte zeichengleich mit `docs/rechtstexte/`
+- Besucherzählung nur bei `VERCEL_ENV=production`, fest im Modus production, einmal im Layout, ohne eigene Ereignisse, kein Speed Insights und kein weiteres Messpaket, Abschnitt 4 der Datenschutzerklärung nennt den Dienst
 - Kanonische Adresse der Startseite entspricht der Hauptadresse
 - robots gibt nur in Production frei und sperrt in Vorschau und lokal
 - Sitemap enthält nur Adressen auf der Hauptadresse, ohne Impressum und Datenschutz
@@ -304,12 +307,14 @@ Keine Geheimnisse in diesem Dokument. Passwörter liegen nur in Vercel und Strat
 - PR #6: Drittes Feedback und Erweiterung (Einstieg, Partner-Calls neutral, Frage zur Zeit, Fotos und Logos der Partner, Bildnachweis). Gemerged am 23. November 2026.
 - PR #7: Dokumentation, Vorschaubild und Livegang. Legt `docs/PROJEKTSTATUS.md` und `CLAUDE.md` im Repo ab, gleicht `ROADMAP.md` und README ab, ergänzt das Vorschaubild für geteilte Links und gibt die Seite in Production für Suchmaschinen frei (kanonische Adresse, robots, Sitemap). Einen früheren Doku-PR gab es nicht. Gemerged am 20. Dezember 2026.
 - PR #8: Prompt-Vorlagen in Abschnitt 13 abgelegt, Stand nach dem Merge von PR #7 nachgezogen. Nur Dokumentation. Gemerged am 20. Dezember 2026.
-- PR #9: Florian Ehrlich als dritter Partner mit Foto, Layout des Partnerblocks auf drei Karten. Stand: offen, Merge macht der Owner.
+- PR #9: Florian Ehrlich als dritter Partner mit Foto, Logo und Link, Layout des Partnerblocks auf drei Karten, längere Texte für GoLet und Mertens Schabow. Gemerged am 22. Dezember 2026.
+- PR #10: Besucherzählung über Vercel Web Analytics, Datenschutzerklärung um Abschnitt 4 ergänzt. Stand: offen, Merge macht der Owner.
 - In der Historie von PR #6 steht eine Zwischenfassung (Partner-Calls als Teil des Mentorings). Sie ist im Endstand vollständig ersetzt.
 
 ### Vercel
 
 - Team voozaatracking's projects, Projekt mentoring-by-anna-und-thilo, Plan Hobby. Vercel Pro: offen, vom Owner zurückgestellt.
+- Web Analytics (seit PR #10): Auf Hobby sind laut Vercel 50.000 gezählte Aufrufe im Monat enthalten, die Auswertung reicht einen Monat zurück, eigene Ereignisse gibt es erst mit Pro (Stand der Vercel-Dokumentation am 22. Dezember 2026). Wird das Kontingent überschritten, zählt Vercel noch drei Tage und pausiert dann sieben Tage. Das Zählskript kommt von der eigenen Adresse unter `/_vercel/insights/`. Diese Pfade gibt es erst nach dem Einschalten in Vercel und einem neuen Deployment.
 - Production: https://www.hygge-homes-academy.de. Die Adresse ohne www leitet dorthin weiter. Adresse auf vercel.app: [eintragen]
 - Production ist öffentlich erreichbar. Ein Merge auf main veröffentlicht den Stand dort. Seit dem Merge von PR #7 ist Production für Suchmaschinen freigegeben.
 - Für die Freigabe zählt die Systemvariable `VERCEL_ENV` von Vercel: nur bei `production` gibt die Seite frei. Die Production ist auch unter ihrer Adresse auf vercel.app erreichbar. Dort gilt dieselbe kanonische Adresse, sie zeigt auf die Hauptadresse.
@@ -373,7 +378,15 @@ Testanfrage auf Production: Mails kommen an, bei Thilo und im zweiten Postfach (
 - PRs nicht beobachten. Merge macht der Owner.
 - Dieses Dokument vor jeder Aufgabe lesen und mit jedem PR fortschreiben.
 
-## 8. Stand nach Session 4 und PR #7 bis #9
+## 8. Stand nach Session 4 und PR #7 bis #10
+
+### Erledigt mit PR #10 (22. Dezember 2026, Claude Code)
+
+- Besucherzählung über Vercel Web Analytics: Paket `@vercel/analytics` 2.0.1, Komponente im Layout, nur in Production
+- Datenschutzerklärung: neuer Abschnitt 4 "Besucherzählung", Überblick in Abschnitt 1 angepasst, Stand auf Dezember 2026, die folgenden Abschnitte um eins weitergezählt (Anfrageformular ist jetzt 5, Links sind jetzt 7). Auftrag des Owners, Thilo war dabei.
+- Grundlage des Wortlauts ist die Seite "Privacy and Compliance" in der Vercel-Dokumentation, gelesen am 22. Dezember 2026
+- Nicht enthalten: Speed Insights, eigene Ereignisse (zum Beispiel abgesendetes Formular), Speicherdauer der Zähldaten im Text
+- 97 Tests grün
 
 ### Erledigt mit PR #9 (22. Dezember 2026, Claude Code)
 
@@ -471,16 +484,17 @@ Testanfrage auf Production: Mails kommen an, bei Thilo und im zweiten Postfach (
 8. **Optional, GmbH:** Rechtstexte von hygge-homes.de aktualisieren lassen
 9. **Einleitung des Partnerblocks (aus PR #9):** Sie nennt weiter nur Baurecht und Steuern, darunter steht jetzt auch die Karte für Versicherungen und Finanzen. Der zweite Satz ("Im Mentoring gibt es Calls mit unseren Partnern und Videos von ihnen.") und die Schlusszeile ("beauftragst du unsere Partner direkt") schließen Florian Ehrlich dem Wortlaut nach ein. Zu klären: Gibt es Calls und Videos mit ihm, und wie soll die Einleitung lauten?
 10. **Bildnachweis im Impressum (aus PR #9):** Die dritte Zeile nennt nur GoLet GmbH und Mertens Schabow Steuerberatung. Porträt und Logo von Florian Ehrlich sind dort nicht genannt. Eine Änderung läuft über `docs/rechtstexte/impressum.md` und braucht die Freigabe von Thilo. Dabei auch die Rechte des Fotografen klären. Keine rechtliche Bewertung aus dem Chat.
-11. **Datenschutzerklärung, Abschnitt 6 (aus PR #9):** Sie zählt die verlinkten Websites auf: Instagram, Spotify, hygge-homes.de sowie GoLet GmbH und Mertens Schabow Steuerberatung. Der Link auf florian-ehrlich.de fehlt dort. Eine Änderung läuft über `docs/rechtstexte/datenschutz.md` und braucht die Freigabe von Thilo. Keine rechtliche Bewertung aus dem Chat.
+11. **Datenschutzerklärung, Abschnitt 7, vor PR #10 Abschnitt 6 (aus PR #9):** Sie zählt die verlinkten Websites auf: Instagram, Spotify, hygge-homes.de sowie GoLet GmbH und Mertens Schabow Steuerberatung. Der Link auf florian-ehrlich.de fehlt dort. Eine Änderung läuft über `docs/rechtstexte/datenschutz.md` und braucht die Freigabe von Thilo. Keine rechtliche Bewertung aus dem Chat.
 12. **Neue Texte der Partnerkarten (aus PR #9):** Die Texte zu GoLet und Mertens Schabow hat Claude Code aus den Websites der Partner formuliert. Die Freigabe der Partner umfasst bisher Fotos, Name und Logos, nicht diese Texte. Vor dem Bewerben der Seite von Thilo und den Partnern bestätigen lassen. Bewusst nicht übernommen: Zahlen von der Website von GoLet (dort stehen 140 und 246 umgenutzte Objekte nebeneinander), Preise, Erfolgsquoten und Aussagen zu Mehreinnahmen.
-13. **Vergütung (aus PR #9):** Die Seite nennt keine Vergütung für Empfehlungen, weil es bei GoLet und Mertens Schabow keine gibt. Gilt das auch für Florian Ehrlich? Wenn nicht, ist zu entscheiden, ob die Seite das sagen muss.
+13. **Besucherzählung in der Datenschutzerklärung (aus PR #10):** Der Wortlaut von Abschnitt 4 stammt von Claude Code und stützt sich auf die Angaben von Vercel. Offen sind drei Punkte: Der Text nennt keine Speicherdauer für die Zähldaten, Vercel nennt dafür nur das Auswertungsfenster. Vercel spricht wörtlich von "keine Cookies von Dritten", der Text sagt "keine Cookies". Das Zählskript enthält eine Funktion, die eine Kennung im Browser-Speicher ablegen kann, die Seite ruft sie nicht auf. Ob für die Zählung eine Einwilligung nötig ist, muss eine fachkundige Person beurteilen. Keine rechtliche Bewertung aus dem Chat.
+14. **Vergütung (aus PR #9):** Die Seite nennt keine Vergütung für Empfehlungen, weil es bei GoLet und Mertens Schabow keine gibt. Gilt das auch für Florian Ehrlich? Wenn nicht, ist zu entscheiden, ob die Seite das sagen muss.
 
 ## 10. Offene Owner-Schritte
 
-PR #7 und PR #8 sind gemerged (20. Dezember 2026). Damit ist die Seite in Production für Suchmaschinen freigegeben. Reihenfolge der offenen Schritte:
+PR #7 und PR #8 sind gemerged (20. Dezember 2026), PR #9 am 22. Dezember 2026. Die Seite ist in Production für Suchmaschinen freigegeben. Reihenfolge der offenen Schritte:
 
 1. Vercel Pro abschließen. Vom Owner zurückgestellt (Stand 20. Dezember 2026), bleibt offen. Grund: Hobby ist laut Vercel auf nicht kommerzielle, private Nutzung beschränkt, und die Verkaufsseite ist unter eigener Domain erreichbar. Der Plan gilt für das ganze Team.
-2. PR #9 prüfen und mergen. Er nimmt Florian Ehrlich als dritten Partner auf. Vorher die Vorschau ansehen und die Rückfragen im PR beantworten (Abschnitt 9, Punkt 9 bis 13).
+2. Besucherzählung einschalten (PR #10). Reihenfolge: zuerst in Vercel im Projekt auf Analytics gehen und Enable klicken, danach PR #10 mergen. Der Merge erzeugt das neue Deployment, das die Pfade unter `/_vercel/insights/` braucht. Wurde zuerst gemerged, nach dem Einschalten unter Deployments das letzte Production-Deployment neu bauen (Redeploy). Danach die Seite auf der Domain einmal aufrufen und in Vercel unter Analytics prüfen, ob der Besuch erscheint. Werbeblocker können die Zählung im eigenen Browser verhindern. Die Rückfragen aus PR #9 sind weiter offen (Abschnitt 9, Punkt 9 bis 12 und 14).
 3. Antwortadresse einer Testanfrage prüfen, falls noch nicht geschehen: Antwortet man auf die Mail, geht sie an den Anfragenden.
 4. Erledigt am 22. Dezember 2026: Die Schreibweise "Johannes Leutgeb" stimmt mit dem Impressum von GoLet überein ("Vertreten durch: Dipl.-Ing. (FH) Johannes Leutgeb"). Die Startseite von GoLet nennt ihn "Geschäftsführer von GoLet".
 5. Prüfbericht der Vorprüfung durch Claude Code laufen lassen (Bildgrößen, Build-Größe, Barrierefreiheit), Bericht lesen, Auffälligkeiten entscheiden. Das Vorschaubild ist mit PR #7 erledigt.
@@ -502,11 +516,11 @@ Erledigt mit PR #7: PROJEKTSTATUS ins Repo übernommen, `ROADMAP.md` und README 
 
 Als erste Nachricht in einen neuen Chat einfügen, dieses Dokument anhängen.
 
-> Kontext: Ich baue die Website "Mentoring by Anna & Thilo" für Hygge Homes (Betreiber Westerwiede & Westerwiede GbR). Onepager mit Anfrageformular, Next.js 16 auf Vercel, Repo voozaatracking/Mentoring-by-Anna-und-Thilo, Mailversand über Strato-SMTP an thilo@hygge-homes.de mit Kopie an ein zweites Postfach, keine Datenbank. Umsetzung läuft über Claude Code, du planst, entscheidest mit mir und formulierst die Prompts. Die vollständige Dokumentation hängt an (PROJEKTSTATUS, Stand 22. Dezember 2026 nach PR #9, im Repo unter docs/PROJEKTSTATUS.md). Lies sie zuerst, besonders Abschnitt 1 (Prüfpunkte), 2 (Grundentscheidungen), 3 (Inhalte und Wortlaute), 9 bis 11 (offene Punkte).
+> Kontext: Ich baue die Website "Mentoring by Anna & Thilo" für Hygge Homes (Betreiber Westerwiede & Westerwiede GbR). Onepager mit Anfrageformular, Next.js 16 auf Vercel, Repo voozaatracking/Mentoring-by-Anna-und-Thilo, Mailversand über Strato-SMTP an thilo@hygge-homes.de mit Kopie an ein zweites Postfach, keine Datenbank. Umsetzung läuft über Claude Code, du planst, entscheidest mit mir und formulierst die Prompts. Die vollständige Dokumentation hängt an (PROJEKTSTATUS, Stand 22. Dezember 2026 nach PR #10, im Repo unter docs/PROJEKTSTATUS.md). Lies sie zuerst, besonders Abschnitt 1 (Prüfpunkte), 2 (Grundentscheidungen), 3 (Inhalte und Wortlaute), 9 bis 11 (offene Punkte).
 >
-> Stand: Die Seite ist inhaltlich fertig und unter https://www.hygge-homes-academy.de erreichbar. Mit PR #7 (gemerged am 20. Dezember 2026) liegt die Dokumentation im Repo, es gibt ein Vorschaubild für geteilte Links, und die Seite ist in Production für Suchmaschinen freigegeben (kanonische Adresse, robots, Sitemap). Die Prompt-Vorlagen stehen in Abschnitt 13. PR #9 nimmt Florian Ehrlich (Versicherungen und Finanzen) als dritten Partner auf. Functions-Region fra1, MAIL_CC gesetzt, Anfragen kommen an. Offen sind Vercel Pro (zurückgestellt), die Prüfung des Livegangs auf der Domain (robots, Sitemap, Vorschaubild), der Prüfbericht der Vorprüfung, die Entscheidung zu den Partnerlogos, die Antwort von Thilo zu den Partner-Calls, die Rückfragen aus PR #9 (Einleitung des Partnerblocks, Bildnachweis, Link in der Datenschutzerklärung, Vergütung), bessere Partnerbilder und Teilnehmerstimmen.
+> Stand: Die Seite ist inhaltlich fertig und unter https://www.hygge-homes-academy.de erreichbar. Mit PR #7 (gemerged am 20. Dezember 2026) liegt die Dokumentation im Repo, es gibt ein Vorschaubild für geteilte Links, und die Seite ist in Production für Suchmaschinen freigegeben (kanonische Adresse, robots, Sitemap). Die Prompt-Vorlagen stehen in Abschnitt 13. Seit PR #9 ist Florian Ehrlich (Versicherungen und Finanzen) dritter Partner. PR #10 ergänzt die Besucherzählung über Vercel Web Analytics und den zugehörigen Abschnitt 4 der Datenschutzerklärung. Functions-Region fra1, MAIL_CC gesetzt, Anfragen kommen an. Offen sind Vercel Pro (zurückgestellt), die Prüfung des Livegangs auf der Domain (robots, Sitemap, Vorschaubild), der Prüfbericht der Vorprüfung, die Entscheidung zu den Partnerlogos, die Antwort von Thilo zu den Partner-Calls, die Rückfragen aus PR #9 (Einleitung des Partnerblocks, Bildnachweis, Link in der Datenschutzerklärung, Vergütung), bessere Partnerbilder und Teilnehmerstimmen.
 >
-> Aktueller Stand von mir: [hier eintragen: Vercel Pro ja/nein, PR #9 gemerged ja/nein, Rückfragen aus PR #9 beantwortet ja/nein, robots und Sitemap geprüft ja/nein, Prüfbericht gelaufen ja/nein, neues Feedback von Thilo ja/nein].
+> Aktueller Stand von mir: [hier eintragen: Vercel Pro ja/nein, PR #10 gemerged ja/nein, Web Analytics in Vercel eingeschaltet ja/nein, Rückfragen aus PR #9 und #10 beantwortet ja/nein, robots und Sitemap geprüft ja/nein, Prüfbericht gelaufen ja/nein, neues Feedback von Thilo ja/nein].
 >
 > Arbeitsweise: Deutsch, direkt, kein Loben, kritisches Feedback, Stichpunkte mit Zwischenüberschriften, keine Gedankenstriche, keine Emojis, kurze Zusammenfassung am Ende. Bei Owner-Schritten in Vercel, GitHub oder Strato Schritt für Schritt mit genauem Klickweg. Prompts für Claude Code immer als Codeblock, so präzise, dass er ohne Rückfragen starten kann. Merge mache ich. Keine Rechtsberatung. Ton der Seite: ehrlich, kein passives Einkommen, kein Preis, keine feste Dauer, du-Ansprache.
 >

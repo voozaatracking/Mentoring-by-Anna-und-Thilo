@@ -1,6 +1,6 @@
 # Roadmap
 
-Stand: 22. Dezember 2026, nach PR #9 (Florian Ehrlich als dritter Partner). Domain `hygge-homes-academy.de` ist verbunden und erreichbar. Seit dem Merge von PR #7 ist die Seite in Production für Suchmaschinen freigegeben. Drittes Feedback von Thilo eingearbeitet, Zahlen auf Stand November 2026, Rechtstexte final.
+Stand: 22. Dezember 2026, nach PR #10 (Besucherzählung über Vercel Web Analytics). PR #9 (Florian Ehrlich als dritter Partner) ist am 22. Dezember 2026 gemerged. Domain `hygge-homes-academy.de` ist verbunden und erreichbar. Seit dem Merge von PR #7 ist die Seite in Production für Suchmaschinen freigegeben. Drittes Feedback von Thilo eingearbeitet, Zahlen auf Stand November 2026, Rechtstexte final.
 
 Führend ist [docs/PROJEKTSTATUS.md](docs/PROJEKTSTATUS.md). Diese Datei ist die Kurzfassung für das Repo: Entscheidungen, Stand und offene Punkte. Weicht sie ab, gilt PROJEKTSTATUS.
 
@@ -66,7 +66,7 @@ Final. Die freigegebenen Fassungen liegen unverändert unter `docs/rechtstexte/`
 - Der Hinweis „Entwurf“ und alle Prüfhinweise sind entfernt.
 - Das Kästchen im Formular lautet „Ich habe die Datenschutzerklärung gelesen.“ Es formuliert keine Einwilligung.
 - Änderungen an den Rechtstexten: zuerst die Datei unter `docs/rechtstexte/` freigeben lassen, dann `content/site.ts` nachziehen.
-- Die Datenschutzerklärung nennt in Abschnitt 6 die Links zu GoLet und Mertens Schabow. Der Link auf florian-ehrlich.de (seit PR #9) steht dort noch nicht. Das ist eine offene Rückfrage an Thilo.
+- Die Datenschutzerklärung nennt in Abschnitt 7 (vor PR #10 Abschnitt 6) die Links zu GoLet und Mertens Schabow. Der Link auf florian-ehrlich.de (seit PR #9) steht dort noch nicht. Das ist eine offene Rückfrage an Thilo.
 - Das Impressum nennt im Bildnachweis die Fotos und Logos der Partner. Thilo hat auch diese Zeile freigegeben.
 
 ## Suchmaschinen und geteilte Links
@@ -88,7 +88,8 @@ Owner-Schritte:
 - [ ] **Vercel Pro.** Nicht abgeschlossen, vom Owner zurückgestellt. Bleibt offen.
 - [x] **PR #7 mergen.** Gemerged am 20. Dezember 2026.
 - [x] **PR #8 mergen.** Gemerged am 20. Dezember 2026.
-- [ ] **PR #9 mergen.** Er nimmt Florian Ehrlich als dritten Partner auf. Vorher die Rückfragen im PR beantworten.
+- [x] **PR #9 mergen.** Gemerged am 22. Dezember 2026. Die Rückfragen daraus sind weiter offen.
+- [ ] **Besucherzählung einschalten (PR #10).** Zuerst in Vercel unter Analytics auf Enable klicken, dann PR #10 mergen. Bei umgekehrter Reihenfolge das Production-Deployment neu bauen. Gezählt wird nur in Production, ohne Cookies. Die Datenschutzerklärung beschreibt die Zählung in Abschnitt 4.
 - [ ] **Livegang auf der Domain prüfen.** https://www.hygge-homes-academy.de/robots.txt und https://www.hygge-homes-academy.de/sitemap.xml im Browser aufrufen, einen Link teilen und das Vorschaubild ansehen, Testanfrage über die Domain senden.
 - [ ] **`SITE_URL` in Vercel prüfen.** Die Variable wird nicht gebraucht. Ist sie gesetzt, muss sie https://www.hygge-homes-academy.de lauten oder gelöscht werden.
 - [ ] **Antwortadresse prüfen.** Auf eine echte Testanfrage antworten: Die Antwort muss an den Anfragenden gehen.

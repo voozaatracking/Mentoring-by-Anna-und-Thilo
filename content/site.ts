@@ -1038,7 +1038,7 @@ export const datenschutz: RechtsSeite = {
   vorab: [
     {
       zeilen: [
-        "Stand: November 2026",
+        "Stand: Dezember 2026",
       ],
     },
   ],
@@ -1048,7 +1048,7 @@ export const datenschutz: RechtsSeite = {
       bloecke: [
         {
           zeilen: [
-            "Diese Seite setzt keine Cookies und nutzt kein Tracking und keine Analyse-Tools. Die Schriften sind auf dem eigenen Server eingebunden, es besteht keine Verbindung zu Google oder anderen Schriftanbietern. Personenbezogene Daten verarbeiten wir nur in zwei Fällen: beim technischen Aufruf der Seite und wenn du uns über das Formular eine Anfrage schickst.",
+            "Diese Seite setzt keine Cookies. Wir zählen die Besuche auf dieser Seite, ohne dich dabei wiederzuerkennen (Abschnitt 4). Werbe-Tracking gibt es nicht. Die Schriften sind auf dem eigenen Server eingebunden, es besteht keine Verbindung zu Google oder anderen Schriftanbietern. Personenbezogene Daten verarbeiten wir nur in drei Fällen: beim technischen Aufruf der Seite, bei der Besucherzählung und wenn du uns über das Formular eine Anfrage schickst.",
           ],
         },
       ],
@@ -1103,7 +1103,32 @@ export const datenschutz: RechtsSeite = {
       ],
     },
     {
-      titel: "4. Anfrageformular",
+      titel: "4. Besucherzählung",
+      bloecke: [
+        {
+          zeilen: [
+            "Wir zählen, wie viele Menschen diese Seite besuchen, welche Seiten sie aufrufen und woher sie kommen. Dafür nutzen wir Vercel Web Analytics, einen Dienst unseres Hosters Vercel (Abschnitt 3).",
+          ],
+        },
+        {
+          zeilen: [
+            "Der Dienst setzt keine Cookies. Bei jedem Seitenaufruf erfasst er: Zeitpunkt, aufgerufene Adresse, zuvor besuchte Seite, ungefähren Standort (Land, Region, Stadt), Betriebssystem, Browser und Gerätetyp. Deine IP-Adresse wird in der Auswertung nicht gespeichert.",
+          ],
+        },
+        {
+          zeilen: [
+            "Um Besuche zu zählen, bildet Vercel aus den Daten des Aufrufs einen Kennwert. Er wird nach 24 Stunden verworfen. Besuche lassen sich damit nicht über mehrere Tage und nicht über andere Websites hinweg zusammenführen. Wir sehen nur zusammengefasste Zahlen und können daraus keine einzelne Person erkennen.",
+          ],
+        },
+        {
+          zeilen: [
+            "Rechtsgrundlage ist unser berechtigtes Interesse daran, die Nutzung der Seite zu verstehen und sie zu verbessern (Art. 6 Abs. 1 lit. f DSGVO). Vercel verarbeitet die Daten in unserem Auftrag. Für die Übermittlung in die USA gilt Abschnitt 3.",
+          ],
+        },
+      ],
+    },
+    {
+      titel: "5. Anfrageformular",
       bloecke: [
         {
           zeilen: [
@@ -1138,17 +1163,17 @@ export const datenschutz: RechtsSeite = {
       ],
     },
     {
-      titel: "5. Kontakt per E-Mail oder Telefon",
+      titel: "6. Kontakt per E-Mail oder Telefon",
       bloecke: [
         {
           zeilen: [
-            "Wenn du uns per E-Mail oder Telefon kontaktierst, verarbeiten wir deine Angaben, um dein Anliegen zu bearbeiten. Rechtsgrundlage ist Art. 6 Abs. 1 lit. b DSGVO, wenn es um ein mögliches Mentoring geht, sonst unser berechtigtes Interesse an der Beantwortung deiner Anfrage (Art. 6 Abs. 1 lit. f DSGVO). Für die Speicherdauer gilt Abschnitt 4.",
+            "Wenn du uns per E-Mail oder Telefon kontaktierst, verarbeiten wir deine Angaben, um dein Anliegen zu bearbeiten. Rechtsgrundlage ist Art. 6 Abs. 1 lit. b DSGVO, wenn es um ein mögliches Mentoring geht, sonst unser berechtigtes Interesse an der Beantwortung deiner Anfrage (Art. 6 Abs. 1 lit. f DSGVO). Für die Speicherdauer gilt Abschnitt 5.",
           ],
         },
       ],
     },
     {
-      titel: "6. Links zu anderen Seiten",
+      titel: "7. Links zu anderen Seiten",
       bloecke: [
         {
           zeilen: [
@@ -1158,7 +1183,7 @@ export const datenschutz: RechtsSeite = {
       ],
     },
     {
-      titel: "7. Verschlüsselung",
+      titel: "8. Verschlüsselung",
       bloecke: [
         {
           zeilen: [
@@ -1168,7 +1193,7 @@ export const datenschutz: RechtsSeite = {
       ],
     },
     {
-      titel: "8. Deine Rechte",
+      titel: "9. Deine Rechte",
       bloecke: [
         {
           zeilen: [
@@ -1189,7 +1214,7 @@ export const datenschutz: RechtsSeite = {
       ],
     },
     {
-      titel: "9. Keine automatisierte Entscheidung",
+      titel: "10. Keine automatisierte Entscheidung",
       bloecke: [
         {
           zeilen: [
@@ -1199,7 +1224,7 @@ export const datenschutz: RechtsSeite = {
       ],
     },
     {
-      titel: "10. Änderungen",
+      titel: "11. Änderungen",
       bloecke: [
         {
           zeilen: [

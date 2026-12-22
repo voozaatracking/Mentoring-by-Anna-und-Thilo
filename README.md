@@ -9,9 +9,10 @@ Die vollständige Projektdokumentation steht in [docs/PROJEKTSTATUS.md](docs/PRO
 ## Technik
 
 - Next.js 16 (App Router), React 19, TypeScript, Tailwind CSS 4, Node 22
-- Laufzeit-Abhängigkeit zusätzlich zum Standard: `nodemailer`
+- Laufzeit-Abhängigkeiten zusätzlich zum Standard: `nodemailer` und `@vercel/analytics`
 - Entwicklungs-Abhängigkeit zusätzlich zum Standard: `vitest`
-- Keine Datenbank, kein Tracking, keine Cookies, keine Animations-, UI- oder Formularbibliothek
+- Keine Datenbank, kein Werbe-Tracking, keine Cookies, keine Animations-, UI- oder Formularbibliothek
+- Besucherzählung über Vercel Web Analytics, nur in Production (`lib/besucherzaehlung.ts`, `components/Besucherzaehlung.tsx`). Sie ist in der Datenschutzerklärung in Abschnitt 4 beschrieben. Wer die Zählung ändert, ändert auch den Text dort.
 
 Hinweis für die Arbeit am Code: `AGENTS.md` verweist auf die mitgelieferte Dokumentation unter `node_modules/next/dist/docs/`. Diese Next-Version weicht in Teilen von älteren Versionen ab.
 
