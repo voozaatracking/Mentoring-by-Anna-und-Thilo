@@ -42,6 +42,9 @@ export const ZUORDNUNG = {
   "xl-wide.webp": "partner-mertens-schabow.webp",
   "lg.png": "logo-golet.png",
   "images.jpeg": "logo-mertens-schabow.jpeg",
+  // Porträt des dritten Partners, vom Owner bereitgestellt (800 x 800 Pixel)
+  "Versicherungen-fur-Ferienwohnung-und-Ferienhaus-Florian-Ehrlich.jpg":
+    "partner-florian-ehrlich.jpg",
 };
 
 export const ZIELNAMEN = Object.values(ZUORDNUNG);

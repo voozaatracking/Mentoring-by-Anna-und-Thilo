@@ -1,6 +1,6 @@
 # Roadmap
 
-Stand: 20. Dezember 2026, nach PR #8. Domain `hygge-homes-academy.de` ist verbunden und erreichbar. Seit dem Merge von PR #7 ist die Seite in Production für Suchmaschinen freigegeben. Drittes Feedback von Thilo eingearbeitet, Zahlen auf Stand November 2026, Rechtstexte final.
+Stand: 22. Dezember 2026, nach PR #9 (Florian Ehrlich als dritter Partner). Domain `hygge-homes-academy.de` ist verbunden und erreichbar. Seit dem Merge von PR #7 ist die Seite in Production für Suchmaschinen freigegeben. Drittes Feedback von Thilo eingearbeitet, Zahlen auf Stand November 2026, Rechtstexte final.
 
 Führend ist [docs/PROJEKTSTATUS.md](docs/PROJEKTSTATUS.md). Diese Datei ist die Kurzfassung für das Repo: Entscheidungen, Stand und offene Punkte. Weicht sie ab, gilt PROJEKTSTATUS.
 
@@ -27,7 +27,7 @@ Diese Punkte sind entschieden und werden nicht neu diskutiert. Tests in `tests/i
 ## Stand der Inhalte
 
 - **Zahlen, Stand November 2026:** 29 Ferienwohnungen, rund 145 Betten, 6 Standorte. Die Werte stehen einmal in `content/site.ts` (Konstante `STAND`) und fließen in Einstieg, Über uns und den Abschnitt Zahlen. Der sechste Standort wird nicht benannt, die Orte stehen mit „unter anderem“.
-- **Partner ergänzt:** Block „Unsere Partner“ im Abschnitt Inhalte, unter dem Hinweis zur Rechts- und Steuerberatung. GoLet GmbH und Mertens Schabow Steuerberatung mit Foto, Logo, Bildzeile und einfachem Link. Keine Aussage zu Vergütung oder Provision.
+- **Partner ergänzt:** Block „Unsere Partner“ im Abschnitt Inhalte, unter dem Hinweis zur Rechts- und Steuerberatung. GoLet GmbH und Mertens Schabow Steuerberatung mit Foto, Logo, Bildzeile und einfachem Link. Seit PR #9 dritter Partner: Florian Ehrlich, Versicherungen und Finanzen, mit Foto, ohne Logo, ohne Link, ohne Kontaktdaten. Zu Calls mit ihm sagt seine Karte nichts. Keine Aussage zu Vergütung oder Provision.
 - **Calls mit den Partnern (drittes Feedback):** Schritt 3 im Ablauf, der Partnerblock und die Frage zur Rechts- oder Steuerberatung sagen, dass es Calls mit den Partnern gibt. Die Liste „Enthalten“ im Beispielpaket bleibt bei fünf Punkten ohne Partner.
 - **Einstieg und Frage zur Zeit (drittes Feedback):** Die Unterzeile im Einstieg spricht vom Aufbau des Business und vom Wachsen auf 29 Ferienwohnungen. Die Antwort auf „Wie viel Zeit muss ich einplanen?“ verweist auf die individuelle Planung.
 - **Bild getauscht:** `hygge-homes-ruecken.jpg` ist die bearbeitete Fassung (1376 x 768 Pixel, 16:9).
@@ -50,14 +50,14 @@ Erledigt in Runde 1:
 
 ## Bilder
 
-Alle 16 Bilder liegen unter ihren Zielnamen in `assets/images/`: zwölf eigene Bilder und vier Dateien der Partner (zwei Fotos, zwei Logos). Es gibt kein Platzhalterbild.
+Alle 17 Bilder liegen unter ihren Zielnamen in `assets/images/`: zwölf eigene Bilder und fünf Dateien der Partner (drei Fotos, zwei Logos). Das Porträt von Florian Ehrlich hat der Owner bereitgestellt (800 x 800 Pixel, endgültige Quelle). Es gibt kein Platzhalterbild.
 
 - Alt-Texte sind anhand der Fotos formuliert, ohne Ortsangaben.
 - Bildausschnitte sind geprüft: Einstieg (mobil und Desktop), Porträts (4:5, Gesicht im oberen Drittel), übrige Fotos im Originalformat 3:2 oder 2:3.
 - Ausnahme: `hygge-homes-ruecken.jpg` ist seit dem Tausch 16:9 und steht mittig im Rahmen 3:2. Beide Personen sind ganz sichtbar. Die Auflösung ist mit 1376 Pixel Breite geringer als bei den übrigen Fotos (2500 Pixel).
 - Die vier Wohnungsbilder haben keine Beschriftung mehr.
 - Das Vorschaubild für geteilte Links (Open Graph und Twitter, 1200 x 630) ist ein Ausschnitt aus `anna-thilo-bank.jpg`. Es liegt als `app/opengraph-image.jpg` und `app/twitter-image.jpg` vor, `npm run vorschaubild` erzeugt es neu. Die Bildadresse ist absolut und liegt auf der Hauptadresse.
-- Partnerfotos stehen im Rahmen 3:2. `partner-golet.png` hat transparente Ecken und rechts eine halbtransparente Pixelspalte. Der Ausschnitt (18 Prozent von oben, Skalierung 1,03) verdeckt beides. Das Teamfoto steht mittig, kein Gesicht ist angeschnitten.
+- Partnerfotos stehen im Rahmen 3:2. `partner-golet.png` hat transparente Ecken und rechts eine halbtransparente Pixelspalte. Der Ausschnitt (18 Prozent von oben, Skalierung 1,03) verdeckt beides. Das Teamfoto steht mittig, kein Gesicht ist angeschnitten. Das Porträt von Florian Ehrlich zeigt die oberen zwei Drittel, Kopf und Schultern sind vollständig. Die Partnerkarten stehen ab 768 Pixel zu dritt nebeneinander, von 520 bis 767 Pixel zu zweit, darunter einzeln.
 
 ## Rechtstexte
 
@@ -87,7 +87,8 @@ Owner-Schritte:
 
 - [ ] **Vercel Pro.** Nicht abgeschlossen, vom Owner zurückgestellt. Bleibt offen.
 - [x] **PR #7 mergen.** Gemerged am 20. Dezember 2026.
-- [ ] **PR #8 mergen.** Er legt die Prompt-Vorlagen in `docs/PROJEKTSTATUS.md`, Abschnitt 13, ab.
+- [x] **PR #8 mergen.** Gemerged am 20. Dezember 2026.
+- [ ] **PR #9 mergen.** Er nimmt Florian Ehrlich als dritten Partner auf. Vorher die Rückfragen im PR beantworten.
 - [ ] **Livegang auf der Domain prüfen.** https://www.hygge-homes-academy.de/robots.txt und https://www.hygge-homes-academy.de/sitemap.xml im Browser aufrufen, einen Link teilen und das Vorschaubild ansehen, Testanfrage über die Domain senden.
 - [ ] **`SITE_URL` in Vercel prüfen.** Die Variable wird nicht gebraucht. Ist sie gesetzt, muss sie https://www.hygge-homes-academy.de lauten oder gelöscht werden.
 - [ ] **Antwortadresse prüfen.** Auf eine echte Testanfrage antworten: Die Antwort muss an den Anfragenden gehen.
@@ -95,7 +96,7 @@ Owner-Schritte:
 - [ ] **Prüfbericht** durch Claude Code laufen lassen (Bildgrößen, Build-Größe, Barrierefreiheit).
 - [ ] **Logos entscheiden.** Logo von Mertens Schabow tauschen oder beide Logos entfernen.
 
-Bei Thilo offen: Antwort zu den Partner-Calls, bessere Partnerbilder, Teilnehmerstimmen.
+Bei Thilo offen: Antwort zu den Partner-Calls, bessere Partnerbilder, Teilnehmerstimmen. Aus PR #9: Wortlaut der Einleitung im Partnerblock (sie nennt nur Baurecht und Steuern), Bildnachweis im Impressum für das Porträt von Florian Ehrlich, Frage nach einer Vergütung für Empfehlungen.
 
 ### Erledigt am 20. Dezember 2026
 

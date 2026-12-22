@@ -150,18 +150,21 @@ describe("Inhalte in content/site.ts", () => {
     expect(enthalten).toEqual([]);
   });
 
-  it("geben beiden Partnerkarten Bild, Logo und Bildzeile", () => {
+  it("geben allen drei Partnerkarten Bild und Bildzeile, den ersten beiden ein Logo", () => {
     const karten = inhalt.inhalte.partner.karten;
-    expect(karten).toHaveLength(2);
+    expect(karten).toHaveLength(3);
     for (const karte of karten) {
       expect(Object.keys(inhalt.bilder)).toContain(karte.bild);
-      expect(Object.keys(inhalt.bilder)).toContain(karte.logo);
+      if (karte.logo) expect(Object.keys(inhalt.bilder)).toContain(karte.logo);
       expect(karte.bildzeile.trim().length).toBeGreaterThan(0);
     }
     expect(karten.map((karte) => [karte.bild, karte.logo, karte.bildzeile])).toEqual([
       ["partnerGolet", "logoGolet", "Johannes Leutgeb, Geschäftsführer"],
       ["partnerMertensSchabow", "logoMertensSchabow", "Das Team der Kanzlei"],
+      // Dritte Karte bewusst ohne Logo und ohne Link.
+      ["partnerFlorianEhrlich", undefined, "Versicherungen und Finanzen"],
     ]);
+    expect(karten[2].link).toBeUndefined();
   });
 
   it("enthalten das Wort Architekt nicht", () => {
