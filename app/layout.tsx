@@ -1,6 +1,7 @@
 import type { Metadata, Viewport } from "next";
 import localFont from "next/font/local";
 import "./globals.css";
+import { Besucherzaehlung } from "@/components/Besucherzaehlung";
 import { Fusszeile } from "@/components/Fusszeile";
 import { Kopfzeile } from "@/components/Kopfzeile";
 import { kopfzeile, ui } from "@/content/site";
@@ -72,6 +73,8 @@ export default function RootLayout({
           {children}
         </main>
         <Fusszeile />
+        {/* Besucherzählung nur in Production, siehe lib/besucherzaehlung.ts */}
+        <Besucherzaehlung />
       </body>
     </html>
   );

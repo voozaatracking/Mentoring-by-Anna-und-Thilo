@@ -1,10 +1,10 @@
 # Datenschutzerklärung
 
-Stand: November 2026
+Stand: Dezember 2026
 
 ## 1. Das Wichtigste in Kürze
 
-Diese Seite setzt keine Cookies und nutzt kein Tracking und keine Analyse-Tools. Die Schriften sind auf dem eigenen Server eingebunden, es besteht keine Verbindung zu Google oder anderen Schriftanbietern. Personenbezogene Daten verarbeiten wir nur in zwei Fällen: beim technischen Aufruf der Seite und wenn du uns über das Formular eine Anfrage schickst.
+Diese Seite setzt keine Cookies. Wir zählen die Besuche auf dieser Seite, ohne dich dabei wiederzuerkennen (Abschnitt 4). Werbe-Tracking gibt es nicht. Die Schriften sind auf dem eigenen Server eingebunden, es besteht keine Verbindung zu Google oder anderen Schriftanbietern. Personenbezogene Daten verarbeiten wir nur in drei Fällen: beim technischen Aufruf der Seite, bei der Besucherzählung und wenn du uns über das Formular eine Anfrage schickst.
 
 ## 2. Verantwortlicher
 
@@ -28,7 +28,17 @@ Vercel speichert diese Logdateien nur so lange, wie es für den technischen Betr
 
 Vercel hat seinen Sitz in den USA. Die Übermittlung erfolgt auf Grundlage des EU-US Data Privacy Framework (Angemessenheitsbeschluss nach Art. 45 DSGVO) und ergänzend auf Grundlage von Standardvertragsklauseln (Art. 46 DSGVO).
 
-## 4. Anfrageformular
+## 4. Besucherzählung
+
+Wir zählen, wie viele Menschen diese Seite besuchen, welche Seiten sie aufrufen und woher sie kommen. Dafür nutzen wir Vercel Web Analytics, einen Dienst unseres Hosters Vercel (Abschnitt 3).
+
+Der Dienst setzt keine Cookies. Bei jedem Seitenaufruf erfasst er: Zeitpunkt, aufgerufene Adresse, zuvor besuchte Seite, ungefähren Standort (Land, Region, Stadt), Betriebssystem, Browser und Gerätetyp. Deine IP-Adresse wird in der Auswertung nicht gespeichert.
+
+Um Besuche zu zählen, bildet Vercel aus den Daten des Aufrufs einen Kennwert. Er wird nach 24 Stunden verworfen. Besuche lassen sich damit nicht über mehrere Tage und nicht über andere Websites hinweg zusammenführen. Wir sehen nur zusammengefasste Zahlen und können daraus keine einzelne Person erkennen.
+
+Rechtsgrundlage ist unser berechtigtes Interesse daran, die Nutzung der Seite zu verstehen und sie zu verbessern (Art. 6 Abs. 1 lit. f DSGVO). Vercel verarbeitet die Daten in unserem Auftrag. Für die Übermittlung in die USA gilt Abschnitt 3.
+
+## 5. Anfrageformular
 
 Wenn du uns über das Formular eine Anfrage schickst, verarbeiten wir folgende Angaben: Name, E-Mail-Adresse, Telefonnummer, deinen aktuellen Stand (Auswahl) und, falls du sie ausfüllst, deine Nachricht. Name, E-Mail-Adresse, Telefonnummer und Stand sind Pflichtangaben. Ohne sie können wir deine Anfrage nicht bearbeiten. Die Telefonnummer brauchen wir, um das Erstgespräch mit dir abzustimmen.
 
@@ -42,19 +52,19 @@ Schutz vor Missbrauch: Um zu verhindern, dass das Formular massenhaft genutzt wi
 
 Speicherdauer: Anfragen, aus denen kein Mentoring entsteht, löschen wir spätestens sechs Monate nach dem letzten Kontakt. Entsteht ein Vertrag, bewahren wir die Daten auf, solange gesetzliche Aufbewahrungspflichten es verlangen.
 
-## 5. Kontakt per E-Mail oder Telefon
+## 6. Kontakt per E-Mail oder Telefon
 
-Wenn du uns per E-Mail oder Telefon kontaktierst, verarbeiten wir deine Angaben, um dein Anliegen zu bearbeiten. Rechtsgrundlage ist Art. 6 Abs. 1 lit. b DSGVO, wenn es um ein mögliches Mentoring geht, sonst unser berechtigtes Interesse an der Beantwortung deiner Anfrage (Art. 6 Abs. 1 lit. f DSGVO). Für die Speicherdauer gilt Abschnitt 4.
+Wenn du uns per E-Mail oder Telefon kontaktierst, verarbeiten wir deine Angaben, um dein Anliegen zu bearbeiten. Rechtsgrundlage ist Art. 6 Abs. 1 lit. b DSGVO, wenn es um ein mögliches Mentoring geht, sonst unser berechtigtes Interesse an der Beantwortung deiner Anfrage (Art. 6 Abs. 1 lit. f DSGVO). Für die Speicherdauer gilt Abschnitt 5.
 
-## 6. Links zu anderen Seiten
+## 7. Links zu anderen Seiten
 
 Diese Seite enthält Links zu Instagram, Spotify, hygge-homes.de und zu den Websites unserer Partner GoLet GmbH und Mertens Schabow Steuerberatung. Es handelt sich um einfache Links, nichts davon ist eingebettet. Eine Verbindung zu diesen Anbietern entsteht erst, wenn du einen Link anklickst. Dann gilt die Datenschutzerklärung des jeweiligen Anbieters.
 
-## 7. Verschlüsselung
+## 8. Verschlüsselung
 
 Diese Seite nutzt eine TLS-Verschlüsselung. Du erkennst sie an „https://“ in der Adresszeile und am Schloss-Symbol deines Browsers. Daten, die du über das Formular schickst, können während der Übertragung nicht von Dritten mitgelesen werden.
 
-## 8. Deine Rechte
+## 9. Deine Rechte
 
 Du hast das Recht auf Auskunft über deine bei uns gespeicherten Daten (Art. 15 DSGVO), auf Berichtigung (Art. 16 DSGVO), auf Löschung (Art. 17 DSGVO), auf Einschränkung der Verarbeitung (Art. 18 DSGVO) und auf Datenübertragbarkeit (Art. 20 DSGVO). Wende dich dafür an die Kontaktdaten in Abschnitt 2.
 
@@ -62,10 +72,10 @@ Du hast das Recht auf Auskunft über deine bei uns gespeicherten Daten (Art. 15 
 
 Du hast außerdem das Recht, dich bei einer Datenschutz-Aufsichtsbehörde zu beschweren. Für uns zuständig ist der Landesbeauftragte für den Datenschutz Niedersachsen, Prinzenstraße 5, 30159 Hannover.
 
-## 9. Keine automatisierte Entscheidung
+## 10. Keine automatisierte Entscheidung
 
 Wir treffen keine Entscheidungen, die ausschließlich auf einer automatisierten Verarbeitung beruhen, und erstellen keine Profile.
 
-## 10. Änderungen
+## 11. Änderungen
 
 Wir passen diese Datenschutzerklärung an, wenn sich die Seite oder die Rechtslage ändert. Es gilt die jeweils hier veröffentlichte Fassung.
