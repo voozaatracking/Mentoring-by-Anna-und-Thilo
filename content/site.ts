@@ -99,7 +99,8 @@ export type BildName =
   | "partnerMertensSchabow"
   | "partnerFlorianEhrlich"
   | "logoGolet"
-  | "logoMertensSchabow";
+  | "logoMertensSchabow"
+  | "logoFlorianEhrlich";
 
 export type BildEintrag = {
   /** Zielname der Datei in assets/images/. */
@@ -250,6 +251,11 @@ export const bilder: Record<BildName, BildEintrag> = {
   logoMertensSchabow: {
     datei: "logo-mertens-schabow.jpeg",
     alt: "Logo von Mertens Schabow",
+  },
+  /* Vom Owner bereitgestellt, 1079 x 297 Pixel, transparenter Hintergrund. */
+  logoFlorianEhrlich: {
+    datei: "logo-florian-ehrlich.png",
+    alt: "Logo von Florian Ehrlich",
   },
 };
 
@@ -436,7 +442,7 @@ export const inhalte = {
    * zu Vergütung oder Provision. Ein Test prüft, dass zwei bestimmte Wörter
    * nicht auf der Seite stehen (siehe tests/inhalt.test.ts).
    *
-   * Dritte Karte: Florian Ehrlich, ohne Logo, mit einfachem Link auf seine
+   * Dritte Karte: Florian Ehrlich, mit Logo und einfachem Link auf seine
    * Website, ohne weitere Kontaktdaten. Die Bildzeile nennt bei ihm den
    * Bereich. Zu Calls mit ihm sagt die Karte nichts.
    */
@@ -462,6 +468,7 @@ export const inhalte = {
       },
       {
         bild: "partnerFlorianEhrlich",
+        logo: "logoFlorianEhrlich",
         titel: "Florian Ehrlich",
         bildzeile: "Versicherungen und Finanzen",
         text: "Florian ist auf die Kurzzeitvermietung spezialisiert. Mit ihm klärst du, wie du deine Wohnungen absicherst und welche Wege es bei der Finanzierung gibt. Bei Versicherungen betreut er uns seit 2024 selbst.",

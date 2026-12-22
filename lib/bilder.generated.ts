@@ -20,6 +20,7 @@ import bild13 from "@/assets/images/partner-mertens-schabow.webp";
 import bild14 from "@/assets/images/logo-golet.png";
 import bild15 from "@/assets/images/logo-mertens-schabow.jpeg";
 import bild16 from "@/assets/images/partner-florian-ehrlich.jpg";
+import bild17 from "@/assets/images/logo-florian-ehrlich.png";
 
 /** Vorhandene Bilder nach Zielname. Fehlende Bilder sind nicht enthalten. */
 export const bildDateien: Record<string, StaticImageData | undefined> = {
@@ -40,4 +41,5 @@ export const bildDateien: Record<string, StaticImageData | undefined> = {
   "logo-golet.png": bild14,
   "logo-mertens-schabow.jpeg": bild15,
   "partner-florian-ehrlich.jpg": bild16,
+  "logo-florian-ehrlich.png": bild17,
 };

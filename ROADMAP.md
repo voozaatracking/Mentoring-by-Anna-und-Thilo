@@ -27,7 +27,7 @@ Diese Punkte sind entschieden und werden nicht neu diskutiert. Tests in `tests/i
 ## Stand der Inhalte
 
 - **Zahlen, Stand November 2026:** 29 Ferienwohnungen, rund 145 Betten, 6 Standorte. Die Werte stehen einmal in `content/site.ts` (Konstante `STAND`) und fließen in Einstieg, Über uns und den Abschnitt Zahlen. Der sechste Standort wird nicht benannt, die Orte stehen mit „unter anderem“.
-- **Partner ergänzt:** Block „Unsere Partner“ im Abschnitt Inhalte, unter dem Hinweis zur Rechts- und Steuerberatung. GoLet GmbH und Mertens Schabow Steuerberatung mit Foto, Logo, Bildzeile und einfachem Link. Seit PR #9 dritter Partner: Florian Ehrlich, Versicherungen und Finanzen, mit Foto und einfachem Link auf florian-ehrlich.de, ohne Logo, ohne weitere Kontaktdaten. Zu Calls mit ihm sagt seine Karte nichts. Keine Aussage zu Vergütung oder Provision.
+- **Partner ergänzt:** Block „Unsere Partner“ im Abschnitt Inhalte, unter dem Hinweis zur Rechts- und Steuerberatung. GoLet GmbH und Mertens Schabow Steuerberatung mit Foto, Logo, Bildzeile und einfachem Link. Seit PR #9 dritter Partner: Florian Ehrlich, Versicherungen und Finanzen, mit Foto, Logo und einfachem Link auf florian-ehrlich.de, ohne weitere Kontaktdaten. Zu Calls mit ihm sagt seine Karte nichts. Keine Aussage zu Vergütung oder Provision.
 - **Calls mit den Partnern (drittes Feedback):** Schritt 3 im Ablauf, der Partnerblock und die Frage zur Rechts- oder Steuerberatung sagen, dass es Calls mit den Partnern gibt. Die Liste „Enthalten“ im Beispielpaket bleibt bei fünf Punkten ohne Partner.
 - **Einstieg und Frage zur Zeit (drittes Feedback):** Die Unterzeile im Einstieg spricht vom Aufbau des Business und vom Wachsen auf 29 Ferienwohnungen. Die Antwort auf „Wie viel Zeit muss ich einplanen?“ verweist auf die individuelle Planung.
 - **Bild getauscht:** `hygge-homes-ruecken.jpg` ist die bearbeitete Fassung (1376 x 768 Pixel, 16:9).
@@ -50,7 +50,7 @@ Erledigt in Runde 1:
 
 ## Bilder
 
-Alle 17 Bilder liegen unter ihren Zielnamen in `assets/images/`: zwölf eigene Bilder und fünf Dateien der Partner (drei Fotos, zwei Logos). Das Porträt von Florian Ehrlich hat der Owner bereitgestellt (800 x 800 Pixel, endgültige Quelle). Es gibt kein Platzhalterbild.
+Alle 18 Bilder liegen unter ihren Zielnamen in `assets/images/`: zwölf eigene Bilder und sechs Dateien der Partner (drei Fotos, drei Logos). Porträt (800 x 800 Pixel, endgültige Quelle) und Logo (1079 x 297 Pixel) von Florian Ehrlich hat der Owner bereitgestellt. Es gibt kein Platzhalterbild.
 
 - Alt-Texte sind anhand der Fotos formuliert, ohne Ortsangaben.
 - Bildausschnitte sind geprüft: Einstieg (mobil und Desktop), Porträts (4:5, Gesicht im oberen Drittel), übrige Fotos im Originalformat 3:2 oder 2:3.
@@ -94,9 +94,9 @@ Owner-Schritte:
 - [ ] **Antwortadresse prüfen.** Auf eine echte Testanfrage antworten: Die Antwort muss an den Anfragenden gehen.
 - [ ] **Schreibweise prüfen.** „Johannes Leutgeb, Geschäftsführer“ gegen das Impressum von GoLet.
 - [ ] **Prüfbericht** durch Claude Code laufen lassen (Bildgrößen, Build-Größe, Barrierefreiheit).
-- [ ] **Logos entscheiden.** Logo von Mertens Schabow tauschen oder beide Logos entfernen.
+- [ ] **Logos entscheiden.** Logo von Mertens Schabow tauschen oder alle Logos entfernen. Seit PR #9 gibt es drei.
 
-Bei Thilo offen: Antwort zu den Partner-Calls, bessere Partnerbilder, Teilnehmerstimmen. Aus PR #9: Wortlaut der Einleitung im Partnerblock (sie nennt nur Baurecht und Steuern), Bildnachweis im Impressum für das Porträt von Florian Ehrlich, Link auf florian-ehrlich.de in der Datenschutzerklärung, Frage nach einer Vergütung für Empfehlungen.
+Bei Thilo offen: Antwort zu den Partner-Calls, bessere Partnerbilder, Teilnehmerstimmen. Aus PR #9: Wortlaut der Einleitung im Partnerblock (sie nennt nur Baurecht und Steuern), Bildnachweis im Impressum für Porträt und Logo von Florian Ehrlich, Link auf florian-ehrlich.de in der Datenschutzerklärung, Frage nach einer Vergütung für Empfehlungen.
 
 ### Erledigt am 20. Dezember 2026
 

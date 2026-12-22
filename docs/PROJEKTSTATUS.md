@@ -51,9 +51,9 @@ Stellen mit [eintragen] oder [prüfen] sind vom Owner zu ergänzen.
 | Gesperrte Wörter | "Architekt" und "Gruppe" erscheinen nicht auf der Seite. Beides ist per Test und im gerenderten HTML aller drei Seiten geprüft. |
 | Teilnehmerauswahl | Ins Mentoring kommen nur Menschen, die wirklich umsetzen wollen. |
 | Teilnehmerstimmen | Noch keine. Der Block ist entfernt und kommt zurück, sobald Zitate mit Vorname, Kontext und Einwilligung vorliegen. Empfehlung aus Session 4, noch nicht entschieden: Zitat mit Foto als Einstieg, Kurzvideo (20 bis 30 Sekunden) später. Details in Abschnitt 9. |
-| Partner | GoLet GmbH (Nutzungsänderung und Bauantrag) und Mertens Schabow Steuerberatung (Hamburg). Mit Foto, Logo und Bildzeile. Bei GoLet wird ein Name genannt ("Johannes Leutgeb, Geschäftsführer"), bei Mertens Schabow nur "Das Team der Kanzlei". Seit PR #9 dritter Partner: Florian Ehrlich, Versicherungen und Finanzen, mit Foto und einfachem Link auf florian-ehrlich.de, ohne Logo, ohne weitere Kontaktdaten, ohne Bewertungen. Keine Vergütung für Empfehlungen, deshalb kein Hinweis dazu. Für Florian Ehrlich ist das nicht bestätigt: [prüfen] |
+| Partner | GoLet GmbH (Nutzungsänderung und Bauantrag) und Mertens Schabow Steuerberatung (Hamburg). Mit Foto, Logo und Bildzeile. Bei GoLet wird ein Name genannt ("Johannes Leutgeb, Geschäftsführer"), bei Mertens Schabow nur "Das Team der Kanzlei". Seit PR #9 dritter Partner: Florian Ehrlich, Versicherungen und Finanzen, mit Foto, Logo und einfachem Link auf florian-ehrlich.de, ohne weitere Kontaktdaten, ohne Bewertungen. Keine Vergütung für Empfehlungen, deshalb kein Hinweis dazu. Für Florian Ehrlich ist das nicht bestätigt: [prüfen] |
 | Partner-Calls | Die Seite sagt, dass es Calls mit den Partnern und Videos von ihnen gibt. Sie sagt nirgends, ob diese enthalten sind. Die Liste "Enthalten" nennt die Partner nicht (Test). Beratung zum Einzelfall beauftragen und bezahlen Teilnehmer direkt bei den Partnern. Zu Calls mit Florian Ehrlich macht seine Karte keine Aussage. Die Einleitung des Partnerblocks und die Schlusszeile sind unverändert und sprechen allgemein von "unseren Partnern", sie schließen ihn damit dem Wortlaut nach ein (Rückfrage aus PR #9). |
-| Freigabe der Partner | GoLet und Mertens Schabow haben Fotos, Name und Logos freigegeben (Stand 23. November 2026, laut Owner). Der Bildnachweis im Impressum sagt "Nutzung mit Freigabe". Die Freigaben schriftlich aufbewahren. Neue Bilder der Partner brauchen eine neue Freigabe. Florian Ehrlich: Nennung, Text und Foto sind freigegeben (Stand 22. Dezember 2026, laut Owner). Der Bildnachweis im Impressum nennt ihn nicht, und die Datenschutzerklärung nennt den Link auf seine Website nicht (Rückfragen aus PR #9). |
+| Freigabe der Partner | GoLet und Mertens Schabow haben Fotos, Name und Logos freigegeben (Stand 23. November 2026, laut Owner). Der Bildnachweis im Impressum sagt "Nutzung mit Freigabe". Die Freigaben schriftlich aufbewahren. Neue Bilder der Partner brauchen eine neue Freigabe. Florian Ehrlich: Nennung, Text und Foto sind freigegeben (Stand 22. Dezember 2026, laut Owner). Das Logo hat der Owner am selben Tag nachgereicht, eine ausdrückliche Freigabe für das Logo ist nicht dokumentiert: [prüfen] Der Bildnachweis im Impressum nennt ihn nicht, und die Datenschutzerklärung nennt den Link auf seine Website nicht (Rückfragen aus PR #9). |
 | Datenhaltung | Keine Datenbank. Anfragen gehen nur per E-Mail raus. |
 | Absicherung | Kopie jeder Anfrage an ein zweites Postfach (MAIL_CC). Die Datenschutzerklärung nennt diese Kopie, MAIL_CC muss deshalb gesetzt sein. Gesetzt und bestätigt (20. Dezember 2026, laut Owner). |
 | Hosting | Vercel, Plan Hobby. Hobby ist laut Vercel für nicht kommerzielle Nutzung gedacht. Vercel Pro ist nicht abgeschlossen und vom Owner zurückgestellt (Stand 20. Dezember 2026). Der Punkt bleibt offen, weil die Seite unter eigener Domain erreichbar ist. |
@@ -107,7 +107,7 @@ Das Repo ist für den Wortlaut führend. Diese Texte stehen hier, weil der Chat 
 - `inhalte.partner.schlusszeile`: Brauchst du Beratung für dein Objekt, beauftragst du unsere Partner direkt. Ob du das tust, entscheidest du selbst.
 - Partnerkarte 1: GoLet GmbH. Bildzeile "Johannes Leutgeb, Geschäftsführer". Text "Nutzungsänderung und Bauantrag für Ferienwohnungen." Link golet.de.
 - Partnerkarte 2: Mertens Schabow Steuerberatung. Bildzeile "Das Team der Kanzlei". Text "Steuerberatung aus Hamburg, unter anderem für Immobilien." Link mertens-schabow.de.
-- Partnerkarte 3 (seit PR #9): Florian Ehrlich. Bildzeile "Versicherungen und Finanzen". Text "Florian ist auf die Kurzzeitvermietung spezialisiert. Mit ihm klärst du, wie du deine Wohnungen absicherst und welche Wege es bei der Finanzierung gibt. Bei Versicherungen betreut er uns seit 2024 selbst." Link florian-ehrlich.de. Kein Logo.
+- Partnerkarte 3 (seit PR #9): Florian Ehrlich. Bildzeile "Versicherungen und Finanzen". Text "Florian ist auf die Kurzzeitvermietung spezialisiert. Mit ihm klärst du, wie du deine Wohnungen absicherst und welche Wege es bei der Finanzierung gibt. Bei Versicherungen betreut er uns seit 2024 selbst." Link florian-ehrlich.de. Mit Logo.
 - Frage "Ist das Mentoring eine Rechts- oder Steuerberatung?": Nein. Wir teilen unsere Erfahrung aus der Praxis. Für Verträge, Nutzungsänderung und Steuern brauchst du Fachleute. Wir sagen dir, wann. Dafür gibt es Calls mit unseren Partnern. Eine Beratung zu deinem Einzelfall beauftragst du direkt bei ihnen.
 - Frage "Wie viel Zeit muss ich einplanen?": Das planen wir individuell mit dir. Wir schauen auf deinen Stand, dein Ziel und deine Woche. Daraus ergibt sich ein Tempo, das in deinen Alltag passt.
 - Impressum, Bildnachweis, dritte Zeile: Fotos und Logos unserer Partner: GoLet GmbH und Mertens Schabow Steuerberatung, Nutzung mit Freigabe.
@@ -139,7 +139,7 @@ Alle Texte liegen zentral in `content/site.ts`. Das Repo ist für den Wortlaut f
 2. **Einstieg:** Bild über die volle Breite, Textkarte. H1 "Ein Business aufbauen, das zu deinem Familienleben passt". Unterzeile mit persönlicher Begleitung und Schwerpunkt Kurzzeitvermietung (Wortlaut in Abschnitt 3). Zahlenzeile aus `STAND`.
 3. **Die ehrliche Frage (#frage):** "Passt das überhaupt zu uns?" mit drei Karten.
 4. **Über uns (#ueber-uns):** vier Stationen, zwei Rollenkarten, Leitsatz als Zitat.
-5. **Inhalte (#inhalte):** Einleitung mit Öffnung für andere Vorhaben, sechs Themenkarten, Reihe "Aus unseren Wohnungen" ohne Kachelbeschriftungen, Hinweis zur Rechts- und Steuerberatung, Block "Unsere Partner" mit drei Karten (Foto, Logo, Titel, Bildzeile, Text, Link, wobei das Logo bei der dritten Karte fehlt) und Schlusszeile.
+5. **Inhalte (#inhalte):** Einleitung mit Öffnung für andere Vorhaben, sechs Themenkarten, Reihe "Aus unseren Wohnungen" ohne Kachelbeschriftungen, Hinweis zur Rechts- und Steuerberatung, Block "Unsere Partner" mit drei Karten (Foto, Logo, Titel, Bildzeile, Text, Link) und Schlusszeile.
 6. **So läuft es ab (#ablauf):** Einleitung mit 1:1-Calls und flexibler Dauer, vier Schritte ohne Zeitangabe, Zeitleiste mit Scroll-Effekt. Schritt 3 nennt die Calls mit den Partnern.
 7. **Selbsttest (#selbsttest):** sechs Fragen, interaktiv.
 8. **Für wen (#fuer-wen):** zwei Karten.
@@ -193,13 +193,13 @@ Ausnahme von "kein Schwarz": Logos Dritter bleiben farblich unverändert. Kein F
 - Drei Karten nebeneinander ab 768 Pixel: GoLet, Mertens Schabow, Florian Ehrlich. Zwei Spalten von 520 bis 767 Pixel, darunter eine. So bleibt jedes Foto in zwei und drei Spalten höchstens rund 360 Pixel breit, in einer Spalte höchstens 487 Pixel.
 - Aufbau von oben nach unten: Foto, Logo, Titel, Bildzeile in gedämpfter Schrift, Text, Link. Kein Bild ist verlinkt. Logo und Link sind freiwillig (`PartnerKarte` in `content/site.ts`). Fehlt eines, entfällt seine Zeile ganz, es bleibt keine leere Fläche.
 - Foto über die volle Kartenbreite, Seitenverhältnis 3:2, `object-fit: cover`, obere Ecken mit dem Kartenradius, über `next/image`, nicht priorisiert.
-- Logozeile mit fester Höhe von 40 Pixel, damit die Titel der Karten mit Logo auf gleicher Höhe stehen. GoLet-Logo 28 Pixel hoch, Logo von Mertens Schabow 40 mal 40 Pixel mit Radius 8 Pixel. Die Karte von Florian Ehrlich hat kein Logo, ihr Titel steht deshalb 52 Pixel höher als die beiden anderen.
+- Logozeile mit fester Höhe von 40 Pixel, damit die Titel aller drei Karten auf gleicher Höhe stehen. GoLet-Logo 28 Pixel hoch, Logo von Mertens Schabow 40 mal 40 Pixel mit Radius 8 Pixel, Logo von Florian Ehrlich 40 Pixel hoch und damit 145 Pixel breit. Es nutzt die volle Höhe der Zeile, weil die Wortmarke zwei Textzeilen hat.
 - Logos laufen über eine eigene Logo-Komponente. Die allgemeine Bildkomponente füllt immer einen Rahmen mit Hintergrund und Radius, das passt für Logos nicht.
 - Geprüft bei 320, 375, 768 und 1280 Pixel, kein Überlauf, auch mit drei Karten.
 
 ### Bekannte Schwächen
 
-- **Titelhöhe der dritten Partnerkarte:** Ohne Logo steht der Titel von Florian Ehrlich höher als die beiden anderen. Einheitlich würde es erst, wenn alle Karten ein Logo haben, keine eines hat, oder die Logos unter den Text wandern. Nicht entschieden.
+- **Logo von Florian Ehrlich:** Bei 40 Pixel Höhe ist der Name lesbar, die Unterzeile "Versicherung & Kurzzeitvermietung" nur noch als Linie zu erkennen. Größer geht es nur mit einer höheren Logozeile für alle Karten. Der Name steht direkt darunter noch einmal als Titel. Außerdem sagt das Logo "Versicherung & Kurzzeitvermietung", die Karte "Versicherungen und Finanzen".
 
 - **Logo von Mertens Schabow:** Bei 40 mal 40 Pixel ist der Schriftzug nicht lesbar, man sieht nur eine dunkelblaue Fläche. Lösung nur über eine andere Datei (Wortmarke im Querformat, transparenter Hintergrund, am besten SVG). Liegt bis zum Livegang keine vor, ist zu entscheiden, ob beide Logos entfallen. Empfehlung aus Session 4: dann beide entfernen. Die Titel tragen die Firmennamen ohnehin.
 - **Foto von GoLet:** Deutlich dunkler als das Teamfoto und auf hochauflösenden Bildschirmen etwas weicher.
@@ -207,7 +207,7 @@ Ausnahme von "kein Schwarz": Logos Dritter bleiben farblich unverändert. Kein F
 
 ## 6. Bilder
 
-Quelle: Shooting vom 10. September 2026, Wohnungsfotos von hygge-homes.de, Fotos und Logos der Partner. Nutzungsrechte der Shooting-Fotos liegen bei Anna und Thilo, die Wohnungsfotos sind von der Hygge Homes ND GmbH freigegeben. Die Partnerbilder sind von GoLet und Mertens Schabow freigegeben, das Porträt von Florian Ehrlich hat der Owner bereitgestellt und als freigegeben gemeldet. Ablage unter `assets/images/` (mit `LIESMICH.md`), Einbindung über `lib/bilder.generated.ts`, Prüfung beim Build über `scripts/bilder.mjs` (muss 17 von 17 melden).
+Quelle: Shooting vom 10. September 2026, Wohnungsfotos von hygge-homes.de, Fotos und Logos der Partner. Nutzungsrechte der Shooting-Fotos liegen bei Anna und Thilo, die Wohnungsfotos sind von der Hygge Homes ND GmbH freigegeben. Die Partnerbilder sind von GoLet und Mertens Schabow freigegeben, Porträt und Logo von Florian Ehrlich hat der Owner bereitgestellt, das Porträt ist als freigegeben gemeldet. Ablage unter `assets/images/` (mit `LIESMICH.md`), Einbindung über `lib/bilder.generated.ts`, Prüfung beim Build über `scripts/bilder.mjs` (muss 18 von 18 melden).
 
 | Zielname | Einsatz |
 | --- | --- |
@@ -225,6 +225,7 @@ Quelle: Shooting vom 10. September 2026, Wohnungsfotos von hygge-homes.de, Fotos
 | `partner-florian-ehrlich.jpg` | Partnerkarte Florian Ehrlich, Porträt |
 | `logo-golet.png` | Partnerkarte GoLet, Logo |
 | `logo-mertens-schabow.jpeg` | Partnerkarte Mertens Schabow, Logo |
+| `logo-florian-ehrlich.png` | Partnerkarte Florian Ehrlich, Logo |
 
 ### Vorschaubild für geteilte Links
 
@@ -241,7 +242,7 @@ Quelle: Shooting vom 10. September 2026, Wohnungsfotos von hygge-homes.de, Fotos
 - `partner-florian-ehrlich.jpg`: 800 mal 800 Pixel, vom Owner am 22. Dezember 2026 auf main abgelegt, endgültige Quelle. Originalname `Versicherungen-fur-Ferienwohnung-und-Ferienhaus-Florian-Ehrlich.jpg`. Farblich unverändert, kein Filter, keine Retusche, keine Vergrößerung. `object-position` top im Rahmen 3:2: Der Rahmen zeigt die oberen zwei Drittel, Kopf und Schultern sind vollständig, die verschränkten Arme liegen außerhalb. Über dem Kopf bleibt wenig Luft, das gibt das Original vor. Größte Darstellung: 487 Pixel breit in einer Spalte (Fenster bis 519 Pixel), sonst höchstens 358 Pixel. Bei 375 Pixel Fensterbreite sind es 341 Pixel. Eine Ausnahme im Skript oder in einem Test war nicht nötig, es gibt keine Mindestgröße.
 - Herkunft: Die Originalnamen (`sm2x.png`, `xl-wide.webp`, `lg.png`, `images.jpeg`) deuten darauf hin, dass die Dateien aus dem Netz stammen und nicht von den Partnern geliefert wurden. Herkunft: [eintragen]. Für den Tausch Originaldateien bei den Partnern anfordern.
 - Offene Frage aus Session 4: Die Freigabe der Partner sagt nichts über die Rechte der Fotografen. Beim Anfordern der Originaldateien mit abfragen, ob die Partner die Nutzung weitergeben dürfen. Keine rechtliche Bewertung aus dem Chat.
-- Alt-Texte: "Johannes Leutgeb im grauen Pullover sitzt an einem Holztisch und lacht in die Kamera", "Sechs Personen aus dem Team von Mertens Schabow auf und hinter einem grauen Sofa, alle lächeln in die Kamera", "Logo der GoLet GmbH", "Logo von Mertens Schabow", "Florian Ehrlich, Partner für Versicherungen und Finanzen".
+- Alt-Texte: "Johannes Leutgeb im grauen Pullover sitzt an einem Holztisch und lacht in die Kamera", "Sechs Personen aus dem Team von Mertens Schabow auf und hinter einem grauen Sofa, alle lächeln in die Kamera", "Logo der GoLet GmbH", "Logo von Mertens Schabow", "Florian Ehrlich, Partner für Versicherungen und Finanzen", "Logo von Florian Ehrlich".
 
 ### Übrige Hinweise
 
@@ -266,7 +267,7 @@ Keine Geheimnisse in diesem Dokument. Passwörter liegen nur in Vercel und Strat
 ### Struktur
 
 - `app/` mit Startseite, `/impressum`, `/datenschutz`, Route `POST /api/anfrage`
-- `content/site.ts`: alle Texte, Konstante `STAND`, Schalter `SHOW_PLACEHOLDER_MARKS` (false), `ALLOW_INDEXING` (true), `CONTACT_EMAIL`, `HAUPTADRESSE`, Typ `BildName` (mit `partnerGolet`, `partnerMertensSchabow`, `partnerFlorianEhrlich`, `logoGolet`, `logoMertensSchabow`), Typ `PartnerKarte` (Logo und Link freiwillig)
+- `content/site.ts`: alle Texte, Konstante `STAND`, Schalter `SHOW_PLACEHOLDER_MARKS` (false), `ALLOW_INDEXING` (true), `CONTACT_EMAIL`, `HAUPTADRESSE`, Typ `BildName` (mit `partnerGolet`, `partnerMertensSchabow`, `partnerFlorianEhrlich`, `logoGolet`, `logoMertensSchabow`, `logoFlorianEhrlich`), Typ `PartnerKarte` (Logo und Link freiwillig)
 - `lib/indexierung.ts` (Freigabe nur in Production, robots, Sitemap), `lib/metadaten.ts` (kanonische Adresse, robots, Angaben für geteilte Links), `lib/site-url.ts` (Hauptadresse als Basis, `SITE_URL` als optionale Überschreibung)
 - `app/robots.ts`, `app/sitemap.ts`, `app/opengraph-image.jpg`, `app/twitter-image.jpg`
 - `docs/rechtstexte/impressum.md` und `datenschutz.md`: freigegebene Fassungen. Ein Test vergleicht sie Zeichen für Zeichen mit den Seiten. Änderungen an den Rechtstexten laufen immer über diese Dateien.
@@ -284,8 +285,8 @@ Keine Geheimnisse in diesem Dokument. Passwörter liegen nur in Vercel und Strat
 - Liste "Enthalten" hat fünf Punkte, keiner enthält "Partner"
 - Antwort zur Zeit entspricht genau dem Wortlaut und enthält keine Ziffer
 - Schritt 3 des Ablaufs entspricht dem Wortlaut
-- Drei Partnerkarten in fester Reihenfolge, alle mit `bild` und `bildzeile`, die ersten beiden mit `logo` und Link
-- Karte von Florian Ehrlich: Name, Bereich, Text und Alt-Text im Wortlaut, Bilddatei vorhanden und 800 mal 800 Pixel, kein Logo, keine leere Logozeile, genau ein Link auf https://florian-ehrlich.de, keine Kontaktdaten, keine Aussage zu Calls
+- Drei Partnerkarten in fester Reihenfolge, alle mit `bild`, `logo`, `bildzeile` und Link
+- Karte von Florian Ehrlich: Name, Bereich, Text und Alt-Text im Wortlaut, Bilddatei vorhanden und 800 mal 800 Pixel, Logo 40 Pixel hoch in der Logozeile, Logodatei vorhanden, genau ein Link auf https://florian-ehrlich.de, keine Kontaktdaten, keine Aussage zu Calls
 - Rechtstexte zeichengleich mit `docs/rechtstexte/`
 - Kanonische Adresse der Startseite entspricht der Hauptadresse
 - robots gibt nur in Production frei und sperrt in Vorschau und lokal
@@ -377,9 +378,10 @@ Testanfrage auf Production: Mails kommen an, bei Thilo und im zweiten Postfach (
 ### Erledigt mit PR #9 (22. Dezember 2026, Claude Code)
 
 - Florian Ehrlich als dritter Partner: Name, Bereich "Versicherungen und Finanzen", Text und Alt-Text wie vom Owner vorgegeben
-- Porträt vom Owner bereitgestellt (800 mal 800 Pixel), zugeordnet als `partner-florian-ehrlich.jpg`, 17 von 17 Bildern
+- Porträt vom Owner bereitgestellt (800 mal 800 Pixel), zugeordnet als `partner-florian-ehrlich.jpg`
+- Logo vom Owner nachgereicht (1079 mal 297 Pixel, transparenter Hintergrund), zugeordnet als `logo-florian-ehrlich.png`, 18 von 18 Bildern. Farblich unverändert, 40 Pixel hoch, die Titel aller drei Karten stehen auf einer Linie
 - Einfacher Link auf https://florian-ehrlich.de (vom Owner am 22. Dezember 2026 nachgereicht), in neuem Tab, ohne Tracking-Parameter
-- Kein Logo, keine weiteren Kontaktdaten, keine Bewertungen, keine Aussage zu Calls mit ihm
+- Keine weiteren Kontaktdaten, keine Bewertungen, keine Aussage zu Calls mit ihm
 - Partnerblock auf drei Karten: drei Spalten ab 768 Pixel, zwei von 520 bis 767, darunter eine
 - Logo und Link einer Partnerkarte sind freiwillig, ohne leere Fläche
 - Unverändert: Einleitung und Schlusszeile des Partnerblocks, Schritt 3 im Ablauf, häufige Fragen, Rechtstexte
@@ -467,7 +469,7 @@ Testanfrage auf Production: Mails kommen an, bei Thilo und im zweiten Postfach (
 7. **Optional:** höher aufgelöste Retusche des Rücken-Bildes, Wohnungsfotos in höherer Auflösung
 8. **Optional, GmbH:** Rechtstexte von hygge-homes.de aktualisieren lassen
 9. **Einleitung des Partnerblocks (aus PR #9):** Sie nennt weiter nur Baurecht und Steuern, darunter steht jetzt auch die Karte für Versicherungen und Finanzen. Der zweite Satz ("Im Mentoring gibt es Calls mit unseren Partnern und Videos von ihnen.") und die Schlusszeile ("beauftragst du unsere Partner direkt") schließen Florian Ehrlich dem Wortlaut nach ein. Zu klären: Gibt es Calls und Videos mit ihm, und wie soll die Einleitung lauten?
-10. **Bildnachweis im Impressum (aus PR #9):** Die dritte Zeile nennt nur GoLet GmbH und Mertens Schabow Steuerberatung. Das Porträt von Florian Ehrlich ist dort nicht genannt. Eine Änderung läuft über `docs/rechtstexte/impressum.md` und braucht die Freigabe von Thilo. Dabei auch die Rechte des Fotografen klären. Keine rechtliche Bewertung aus dem Chat.
+10. **Bildnachweis im Impressum (aus PR #9):** Die dritte Zeile nennt nur GoLet GmbH und Mertens Schabow Steuerberatung. Porträt und Logo von Florian Ehrlich sind dort nicht genannt. Eine Änderung läuft über `docs/rechtstexte/impressum.md` und braucht die Freigabe von Thilo. Dabei auch die Rechte des Fotografen klären. Keine rechtliche Bewertung aus dem Chat.
 11. **Datenschutzerklärung, Abschnitt 6 (aus PR #9):** Sie zählt die verlinkten Websites auf: Instagram, Spotify, hygge-homes.de sowie GoLet GmbH und Mertens Schabow Steuerberatung. Der Link auf florian-ehrlich.de fehlt dort. Eine Änderung läuft über `docs/rechtstexte/datenschutz.md` und braucht die Freigabe von Thilo. Keine rechtliche Bewertung aus dem Chat.
 12. **Vergütung (aus PR #9):** Die Seite nennt keine Vergütung für Empfehlungen, weil es bei GoLet und Mertens Schabow keine gibt. Gilt das auch für Florian Ehrlich? Wenn nicht, ist zu entscheiden, ob die Seite das sagen muss.
 
@@ -480,7 +482,7 @@ PR #7 und PR #8 sind gemerged (20. Dezember 2026). Damit ist die Seite in Produc
 3. Antwortadresse einer Testanfrage prüfen, falls noch nicht geschehen: Antwortet man auf die Mail, geht sie an den Anfragenden.
 4. Schreibweise "Johannes Leutgeb, Geschäftsführer" gegen das Impressum von GoLet prüfen, falls noch nicht geschehen.
 5. Prüfbericht der Vorprüfung durch Claude Code laufen lassen (Bildgrößen, Build-Größe, Barrierefreiheit), Bericht lesen, Auffälligkeiten entscheiden. Das Vorschaubild ist mit PR #7 erledigt.
-6. Entscheiden: Logo von Mertens Schabow tauschen oder beide Logos entfernen. Diese Entscheidung war für die Zeit vor dem Livegang vorgesehen und ist noch offen.
+6. Entscheiden: Logo von Mertens Schabow tauschen oder alle Logos entfernen. Seit PR #9 hat auch die dritte Karte ein Logo, die Empfehlung "dann beide entfernen" aus Session 4 stammt aus der Zeit davor. Diese Entscheidung war für die Zeit vor dem Livegang vorgesehen und ist noch offen.
 7. Livegang auf der Domain prüfen, das ist nach dem Merge von PR #7 noch nicht geschehen: Testanfrage über die Domain senden. Im Browser https://www.hygge-homes-academy.de/robots.txt und https://www.hygge-homes-academy.de/sitemap.xml aufrufen. Die robots.txt muss "Allow: /" und die Zeile zur Sitemap zeigen. Ein geteilter Link muss das Vorschaubild zeigen. Optional die Domain in der Google Search Console anmelden und die Sitemap einreichen.
 8. In Vercel prüfen, ob die Variable `SITE_URL` gesetzt ist. Sie wird nicht gebraucht. Ist sie gesetzt, muss sie https://www.hygge-homes-academy.de lauten oder gelöscht werden.
 
@@ -568,7 +570,7 @@ Lint, Tests, Build. PR mit Preview-Adresse und Owner-Schritten: Vercel Pro (fall
 
 ### Partnerbilder tauschen
 
-Hinweis: Seit PR #9 sind es 17 Bilder. Vor der Nutzung "16 von 16" auf "17 von 17" ändern.
+Hinweis: Seit PR #9 sind es 18 Bilder und drei Karten. Vor der Nutzung "16 von 16" auf "18 von 18" und "beider Karten" auf "aller Karten" ändern.
 
 ```
 Lies docs/PROJEKTSTATUS.md Abschnitt 5 und 6. Branch fix/partner-bilder auf main.

@@ -41,6 +41,9 @@ const LOGO: Partial<
 > = {
   logoGolet: { hoehe: 28 },
   logoMertensSchabow: { hoehe: 40, breite: 40, klasse: "rounded-[8px]" },
+  // Wortmarke im Querformat mit zwei Textzeilen: volle Höhe der Logozeile,
+  // damit der Name lesbar bleibt. Die Breite folgt aus dem Seitenverhältnis.
+  logoFlorianEhrlich: { hoehe: 40 },
 };
 
 /**

@@ -12,7 +12,7 @@ Kurzfassung:
 
 ## Fotos und Logos der Partner
 
-Diese fünf Dateien zeigen die Partner und werden mit ihrer Freigabe genutzt. Fotos und Logos bleiben farblich unverändert.
+Diese sechs Dateien zeigen die Partner und werden mit ihrer Freigabe genutzt. Fotos und Logos bleiben farblich unverändert.
 
 | Datei | Originalname | Inhalt |
 | --- | --- | --- |
@@ -21,3 +21,4 @@ Diese fünf Dateien zeigen die Partner und werden mit ihrer Freigabe genutzt. Fo
 | `partner-florian-ehrlich.jpg` | `Versicherungen-fur-Ferienwohnung-und-Ferienhaus-Florian-Ehrlich.jpg` | Porträt zur Karte Florian Ehrlich, 800 x 800 Pixel, vom Owner bereitgestellt, endgültige Quelle |
 | `logo-golet.png` | `lg.png` | Logo der GoLet GmbH |
 | `logo-mertens-schabow.jpeg` | `images.jpeg` | Logo von Mertens Schabow |
+| `logo-florian-ehrlich.png` | `funnel_8131bf04-995e-40d1-9b3f-516217d87ccc_1794914998259.png` | Logo von Florian Ehrlich, 1079 x 297 Pixel, vom Owner bereitgestellt |

@@ -97,9 +97,9 @@ describe("Partnerblock im Abschnitt Inhalte", () => {
         text: "Steuerberatung aus Hamburg, unter anderem für Immobilien.",
         link: 'href="https://mertens-schabow.de"',
       },
-      // Dritte Karte ohne Logo.
       {
         foto: 'data-foto="partnerFlorianEhrlich"',
+        logo: 'data-logo="logoFlorianEhrlich"',
         titel: "Florian Ehrlich",
         bildzeile: "Versicherungen und Finanzen",
         text: "Florian ist auf die Kurzzeitvermietung spezialisiert. Mit ihm klärst du, wie du deine Wohnungen absicherst und welche Wege es bei der Finanzierung gibt. Bei Versicherungen betreut er uns seit 2024 selbst.",
@@ -130,8 +130,8 @@ describe("Partnerblock im Abschnitt Inhalte", () => {
   });
 
   it("verlinkt die Bilder nicht und nennt keine Vergütung", () => {
-    // Drei Fotos und zwei Logos.
-    expect([...html.matchAll(/<img /g)]).toHaveLength(5);
+    // Drei Fotos und drei Logos.
+    expect([...html.matchAll(/<img /g)]).toHaveLength(6);
     // Kein Bild steht innerhalb eines Links.
     for (const link of html.matchAll(/<a [^>]*>[\s\S]*?<\/a>/g)) {
       expect(link[0]).not.toContain("<img");
@@ -155,6 +155,7 @@ describe("Partnerblock im Abschnitt Inhalte", () => {
     const karte = inhalte.partner.karten[2];
     expect(karte).toEqual({
       bild: "partnerFlorianEhrlich",
+      logo: "logoFlorianEhrlich",
       titel: "Florian Ehrlich",
       bildzeile: "Versicherungen und Finanzen",
       text: "Florian ist auf die Kurzzeitvermietung spezialisiert. Mit ihm klärst du, wie du deine Wohnungen absicherst und welche Wege es bei der Finanzierung gibt. Bei Versicherungen betreut er uns seit 2024 selbst.",
@@ -165,13 +166,17 @@ describe("Partnerblock im Abschnitt Inhalte", () => {
     );
   });
 
-  it("zeigt die Karte von Florian Ehrlich ohne Logo, mit genau einem Link, ohne Kontaktdaten und ohne Aussage zu Calls", () => {
+  it("zeigt die Karte von Florian Ehrlich mit Logo, genau einem Link, ohne Kontaktdaten und ohne Aussage zu Calls", () => {
     const karte = karten[2];
-    // Kein Logo und keine leere Logozeile: Die Zeile mit fester Höhe fehlt.
-    expect(karte).not.toContain("data-logo");
-    expect(karte).not.toContain("h-10");
-    expect(karten[0]).toContain("h-10");
-    expect(karten[1]).toContain("h-10");
+    // Alle drei Karten haben die Logozeile mit fester Höhe, die Titel stehen auf einer Linie.
+    for (const eine of karten) expect(eine).toContain("h-10");
+    // Wortmarke im Querformat: 40 Pixel hoch, Breite aus dem Seitenverhältnis, kein Radius.
+    expect(karte).toMatch(/data-logo="logoFlorianEhrlich" data-hoehe="40"\/?>/);
+    expect(bilder.logoFlorianEhrlich.alt).toBe("Logo von Florian Ehrlich");
+    expect(bilder.logoFlorianEhrlich.datei).toBe("logo-florian-ehrlich.png");
+    expect(
+      existsSync(path.join(process.cwd(), "assets", "images", bilder.logoFlorianEhrlich.datei)),
+    ).toBe(true);
     // Genau ein Link, und zwar auf seine Website. Das Foto ist nicht verlinkt.
     expect([...karte.matchAll(/<a /g)]).toHaveLength(1);
     expect([...karte.matchAll(/href="([^"]*)"/g)].map((treffer) => treffer[1])).toEqual([

@@ -116,7 +116,7 @@ Diese Punkte sind entschieden. Tests in `tests/inhalt.test.ts` schützen sie.
 - Das Mentoring läuft über persönliche 1:1-Calls. Gruppencalls werden auf der Seite nicht erwähnt, das Wort „Gruppe“ auch nicht.
 - Die Seite sagt, dass es Calls mit den Partnern gibt. Sie sagt nicht, ob diese enthalten sind. Die Liste „Enthalten“ nennt die Partner nicht. Beratung zum Einzelfall beauftragen Teilnehmer direkt bei den Partnern.
 - Das Wort „Architekt“ erscheint nicht auf der Seite.
-- Drei Partner: GoLet GmbH, Mertens Schabow Steuerberatung und Florian Ehrlich (Versicherungen und Finanzen, mit Link, ohne Logo).
+- Drei Partner: GoLet GmbH, Mertens Schabow Steuerberatung und Florian Ehrlich (Versicherungen und Finanzen).
 - Fotos, ein Name und Logos der Partner sind erlaubt. Logos Dritter bleiben farblich unverändert, ohne Filter und ohne Umfärben. Sie sind die einzige Ausnahme von der Regel „kein Schwarz“.
 - Keine Stundenangabe, auch nicht in der Frage zur Zeit.
 
@@ -183,6 +183,7 @@ Zuordnung:
 | `Versicherungen-fur-Ferienwohnung-und-Ferienhaus-Florian-Ehrlich.jpg` | `partner-florian-ehrlich.jpg` | Partnerkarte Florian Ehrlich, Porträt 800 x 800 Pixel, im Rahmen 3:2 von oben |
 | `lg.png` | `logo-golet.png` | Logo GoLet, 28 Pixel hoch |
 | `images.jpeg` | `logo-mertens-schabow.jpeg` | Logo Mertens Schabow, 40 mal 40 Pixel |
+| `funnel_8131bf04-995e-40d1-9b3f-516217d87ccc_1794914998259.png` | `logo-florian-ehrlich.png` | Logo Florian Ehrlich, 40 Pixel hoch |
 
 Die vier Wohnungsbilder haben geringe Auflösung. Sie erscheinen nur als quadratische Kacheln mit höchstens 280 Pixeln Kantenlänge.
 
