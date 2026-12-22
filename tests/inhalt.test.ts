@@ -150,17 +150,23 @@ describe("Inhalte in content/site.ts", () => {
     expect(enthalten).toEqual([]);
   });
 
-  it("geben beiden Partnerkarten Bild, Logo und Bildzeile", () => {
+  it("geben allen drei Partnerkarten Bild, Logo, Bildzeile und Link", () => {
     const karten = inhalt.inhalte.partner.karten;
-    expect(karten).toHaveLength(2);
+    expect(karten).toHaveLength(3);
     for (const karte of karten) {
       expect(Object.keys(inhalt.bilder)).toContain(karte.bild);
-      expect(Object.keys(inhalt.bilder)).toContain(karte.logo);
+      if (karte.logo) expect(Object.keys(inhalt.bilder)).toContain(karte.logo);
       expect(karte.bildzeile.trim().length).toBeGreaterThan(0);
     }
     expect(karten.map((karte) => [karte.bild, karte.logo, karte.bildzeile])).toEqual([
       ["partnerGolet", "logoGolet", "Johannes Leutgeb, Geschäftsführer"],
       ["partnerMertensSchabow", "logoMertensSchabow", "Das Team der Kanzlei"],
+      ["partnerFlorianEhrlich", "logoFlorianEhrlich", "Versicherungen und Finanzen"],
+    ]);
+    expect(karten.map((karte) => karte.link?.href)).toEqual([
+      "https://golet.de",
+      "https://mertens-schabow.de",
+      "https://florian-ehrlich.de",
     ]);
   });
 

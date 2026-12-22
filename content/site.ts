@@ -97,8 +97,10 @@ export type BildName =
   | "wohnungStudio"
   | "partnerGolet"
   | "partnerMertensSchabow"
+  | "partnerFlorianEhrlich"
   | "logoGolet"
-  | "logoMertensSchabow";
+  | "logoMertensSchabow"
+  | "logoFlorianEhrlich";
 
 export type BildEintrag = {
   /** Zielname der Datei in assets/images/. */
@@ -107,6 +109,17 @@ export type BildEintrag = {
 };
 
 export type TitelText = { titel: string; text: string };
+
+/** Karte im Block "Unsere Partner". Logo und Link sind freiwillig. */
+export type PartnerKarte = TitelText & {
+  bild: BildName;
+  /** Fehlt das Logo, entfällt die Logozeile der Karte ganz. */
+  logo?: BildName;
+  /** Zeile unter dem Titel: wer auf dem Foto zu sehen ist oder der Bereich. */
+  bildzeile: string;
+  /** Fehlt der Link, zeigt die Karte keinen. */
+  link?: Verweis;
+};
 
 export type Kennzahl = { vorsatz?: string; wert: number; label: string };
 
@@ -226,6 +239,11 @@ export const bilder: Record<BildName, BildEintrag> = {
     datei: "partner-mertens-schabow.webp",
     alt: "Sechs Personen aus dem Team von Mertens Schabow auf und hinter einem grauen Sofa, alle lächeln in die Kamera",
   },
+  /* Vom Owner bereitgestellt, 800 x 800 Pixel. Farblich unverändert. */
+  partnerFlorianEhrlich: {
+    datei: "partner-florian-ehrlich.jpg",
+    alt: "Florian Ehrlich, Partner für Versicherungen und Finanzen",
+  },
   logoGolet: {
     datei: "logo-golet.png",
     alt: "Logo der GoLet GmbH",
@@ -233,6 +251,11 @@ export const bilder: Record<BildName, BildEintrag> = {
   logoMertensSchabow: {
     datei: "logo-mertens-schabow.jpeg",
     alt: "Logo von Mertens Schabow",
+  },
+  /* Vom Owner bereitgestellt, 1079 x 297 Pixel, transparenter Hintergrund. */
+  logoFlorianEhrlich: {
+    datei: "logo-florian-ehrlich.png",
+    alt: "Logo von Florian Ehrlich",
   },
 };
 
@@ -418,6 +441,10 @@ export const inhalte = {
    * beauftragen Teilnehmer direkt bei den Partnern. Bewusst keine Aussage
    * zu Vergütung oder Provision. Ein Test prüft, dass zwei bestimmte Wörter
    * nicht auf der Seite stehen (siehe tests/inhalt.test.ts).
+   *
+   * Dritte Karte: Florian Ehrlich, mit Logo und einfachem Link auf seine
+   * Website, ohne weitere Kontaktdaten. Die Bildzeile nennt bei ihm den
+   * Bereich. Zu Calls mit ihm sagt die Karte nichts.
    */
   partner: {
     titel: "Unsere Partner",
@@ -428,7 +455,7 @@ export const inhalte = {
         logo: "logoGolet",
         titel: "GoLet GmbH",
         bildzeile: "Johannes Leutgeb, Geschäftsführer",
-        text: "Nutzungsänderung und Bauantrag für Ferienwohnungen.",
+        text: "GoLet ist auf die Nutzungsänderung für Ferienwohnungen spezialisiert. Das Team prüft dein Objekt, gibt dir eine realistische Einschätzung und erstellt den Bauantrag. Das läuft digital und in ganz Deutschland.",
         link: { label: "golet.de", href: "https://golet.de" },
       },
       {
@@ -436,16 +463,18 @@ export const inhalte = {
         logo: "logoMertensSchabow",
         titel: "Mertens Schabow Steuerberatung",
         bildzeile: "Das Team der Kanzlei",
-        text: "Steuerberatung aus Hamburg, unter anderem für Immobilien.",
+        text: "Mertens Schabow ist eine Steuerberatung aus Hamburg, unter anderem für Immobilien. Das Team berät zu Kauf, Vermietung und Verkauf und übernimmt Buchhaltung und Steuererklärung. Die Kanzlei arbeitet digital.",
         link: { label: "mertens-schabow.de", href: "https://mertens-schabow.de" },
       },
-    ] satisfies (TitelText & {
-      bild: BildName;
-      logo: BildName;
-      /** Zeile unter dem Titel: wer auf dem Foto zu sehen ist. */
-      bildzeile: string;
-      link: Verweis;
-    })[],
+      {
+        bild: "partnerFlorianEhrlich",
+        logo: "logoFlorianEhrlich",
+        titel: "Florian Ehrlich",
+        bildzeile: "Versicherungen und Finanzen",
+        text: "Florian ist auf die Kurzzeitvermietung spezialisiert. Mit ihm klärst du, wie du deine Wohnungen absicherst und welche Wege es bei der Finanzierung gibt. Bei Versicherungen betreut er uns seit 2024 selbst.",
+        link: { label: "florian-ehrlich.de", href: "https://florian-ehrlich.de" },
+      },
+    ] as PartnerKarte[],
     schlusszeile:
       "Brauchst du Beratung für dein Objekt, beauftragst du unsere Partner direkt. Ob du das tust, entscheidest du selbst.",
   },
