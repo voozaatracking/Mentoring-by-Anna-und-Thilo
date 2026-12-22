@@ -455,7 +455,7 @@ export const inhalte = {
         logo: "logoGolet",
         titel: "GoLet GmbH",
         bildzeile: "Johannes Leutgeb, Geschäftsführer",
-        text: "Nutzungsänderung und Bauantrag für Ferienwohnungen.",
+        text: "GoLet ist auf die Nutzungsänderung für Ferienwohnungen spezialisiert. Das Team prüft dein Objekt, gibt dir eine realistische Einschätzung und erstellt den Bauantrag. Das läuft digital und in ganz Deutschland.",
         link: { label: "golet.de", href: "https://golet.de" },
       },
       {
@@ -463,7 +463,7 @@ export const inhalte = {
         logo: "logoMertensSchabow",
         titel: "Mertens Schabow Steuerberatung",
         bildzeile: "Das Team der Kanzlei",
-        text: "Steuerberatung aus Hamburg, unter anderem für Immobilien.",
+        text: "Mertens Schabow ist eine Steuerberatung aus Hamburg, unter anderem für Immobilien. Das Team berät zu Kauf, Vermietung und Verkauf und übernimmt Buchhaltung und Steuererklärung. Die Kanzlei arbeitet digital.",
         link: { label: "mertens-schabow.de", href: "https://mertens-schabow.de" },
       },
       {

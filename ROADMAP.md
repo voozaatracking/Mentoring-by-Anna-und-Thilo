@@ -92,11 +92,11 @@ Owner-Schritte:
 - [ ] **Livegang auf der Domain prüfen.** https://www.hygge-homes-academy.de/robots.txt und https://www.hygge-homes-academy.de/sitemap.xml im Browser aufrufen, einen Link teilen und das Vorschaubild ansehen, Testanfrage über die Domain senden.
 - [ ] **`SITE_URL` in Vercel prüfen.** Die Variable wird nicht gebraucht. Ist sie gesetzt, muss sie https://www.hygge-homes-academy.de lauten oder gelöscht werden.
 - [ ] **Antwortadresse prüfen.** Auf eine echte Testanfrage antworten: Die Antwort muss an den Anfragenden gehen.
-- [ ] **Schreibweise prüfen.** „Johannes Leutgeb, Geschäftsführer“ gegen das Impressum von GoLet.
+- [x] **Schreibweise prüfen.** „Johannes Leutgeb“ stimmt mit dem Impressum von GoLet überein (geprüft am 22. Dezember 2026).
 - [ ] **Prüfbericht** durch Claude Code laufen lassen (Bildgrößen, Build-Größe, Barrierefreiheit).
 - [ ] **Logos entscheiden.** Logo von Mertens Schabow tauschen oder alle Logos entfernen. Seit PR #9 gibt es drei.
 
-Bei Thilo offen: Antwort zu den Partner-Calls, bessere Partnerbilder, Teilnehmerstimmen. Aus PR #9: Wortlaut der Einleitung im Partnerblock (sie nennt nur Baurecht und Steuern), Bildnachweis im Impressum für Porträt und Logo von Florian Ehrlich, Link auf florian-ehrlich.de in der Datenschutzerklärung, Frage nach einer Vergütung für Empfehlungen.
+Bei Thilo offen: Antwort zu den Partner-Calls, bessere Partnerbilder, Teilnehmerstimmen. Aus PR #9: Wortlaut der Einleitung im Partnerblock (sie nennt nur Baurecht und Steuern), Bildnachweis im Impressum für Porträt und Logo von Florian Ehrlich, Link auf florian-ehrlich.de in der Datenschutzerklärung, Freigabe der neuen Kartentexte zu GoLet und Mertens Schabow durch die Partner, Frage nach einer Vergütung für Empfehlungen.
 
 ### Erledigt am 20. Dezember 2026
 

@@ -105,8 +105,8 @@ Das Repo ist für den Wortlaut führend. Diese Texte stehen hier, weil der Chat 
 - `ablauf.schritte[2].text`: Du setzt um, wir begleiten dich. In persönlichen 1:1-Calls und per WhatsApp zwischen den Terminen. Dazu Videos und Vorlagen, die du nutzt, wenn es in deinen Alltag passt. Für Baurecht und Steuern gibt es Calls mit unseren Partnern.
 - `inhalte.partner.text`: Für Baurecht und Steuern holen wir Fachleute dazu, mit denen wir selbst zusammenarbeiten. Im Mentoring gibt es Calls mit unseren Partnern und Videos von ihnen.
 - `inhalte.partner.schlusszeile`: Brauchst du Beratung für dein Objekt, beauftragst du unsere Partner direkt. Ob du das tust, entscheidest du selbst.
-- Partnerkarte 1: GoLet GmbH. Bildzeile "Johannes Leutgeb, Geschäftsführer". Text "Nutzungsänderung und Bauantrag für Ferienwohnungen." Link golet.de.
-- Partnerkarte 2: Mertens Schabow Steuerberatung. Bildzeile "Das Team der Kanzlei". Text "Steuerberatung aus Hamburg, unter anderem für Immobilien." Link mertens-schabow.de.
+- Partnerkarte 1: GoLet GmbH. Bildzeile "Johannes Leutgeb, Geschäftsführer". Text "GoLet ist auf die Nutzungsänderung für Ferienwohnungen spezialisiert. Das Team prüft dein Objekt, gibt dir eine realistische Einschätzung und erstellt den Bauantrag. Das läuft digital und in ganz Deutschland." Link golet.de.
+- Partnerkarte 2: Mertens Schabow Steuerberatung. Bildzeile "Das Team der Kanzlei". Text "Mertens Schabow ist eine Steuerberatung aus Hamburg, unter anderem für Immobilien. Das Team berät zu Kauf, Vermietung und Verkauf und übernimmt Buchhaltung und Steuererklärung. Die Kanzlei arbeitet digital." Link mertens-schabow.de.
 - Partnerkarte 3 (seit PR #9): Florian Ehrlich. Bildzeile "Versicherungen und Finanzen". Text "Florian ist auf die Kurzzeitvermietung spezialisiert. Mit ihm klärst du, wie du deine Wohnungen absicherst und welche Wege es bei der Finanzierung gibt. Bei Versicherungen betreut er uns seit 2024 selbst." Link florian-ehrlich.de. Mit Logo.
 - Frage "Ist das Mentoring eine Rechts- oder Steuerberatung?": Nein. Wir teilen unsere Erfahrung aus der Praxis. Für Verträge, Nutzungsänderung und Steuern brauchst du Fachleute. Wir sagen dir, wann. Dafür gibt es Calls mit unseren Partnern. Eine Beratung zu deinem Einzelfall beauftragst du direkt bei ihnen.
 - Frage "Wie viel Zeit muss ich einplanen?": Das planen wir individuell mit dir. Wir schauen auf deinen Stand, dein Ziel und deine Woche. Daraus ergibt sich ein Tempo, das in deinen Alltag passt.
@@ -384,6 +384,7 @@ Testanfrage auf Production: Mails kommen an, bei Thilo und im zweiten Postfach (
 - Keine weiteren Kontaktdaten, keine Bewertungen, keine Aussage zu Calls mit ihm
 - Partnerblock auf drei Karten: drei Spalten ab 768 Pixel, zwei von 520 bis 767, darunter eine
 - Logo und Link einer Partnerkarte sind freiwillig, ohne leere Fläche
+- Texte der Karten von GoLet und Mertens Schabow auf drei Sätze erweitert, damit alle drei Karten ähnlich gefüllt sind (Wunsch des Owners). Grundlage sind die Websites der Partner, gelesen am 22. Dezember 2026. Wortlaute in Abschnitt 3. Von den Partnern sind diese Texte nicht freigegeben: [prüfen]
 - Unverändert: Einleitung und Schlusszeile des Partnerblocks, Schritt 3 im Ablauf, häufige Fragen, Rechtstexte
 - 90 Tests grün
 
@@ -471,16 +472,17 @@ Testanfrage auf Production: Mails kommen an, bei Thilo und im zweiten Postfach (
 9. **Einleitung des Partnerblocks (aus PR #9):** Sie nennt weiter nur Baurecht und Steuern, darunter steht jetzt auch die Karte für Versicherungen und Finanzen. Der zweite Satz ("Im Mentoring gibt es Calls mit unseren Partnern und Videos von ihnen.") und die Schlusszeile ("beauftragst du unsere Partner direkt") schließen Florian Ehrlich dem Wortlaut nach ein. Zu klären: Gibt es Calls und Videos mit ihm, und wie soll die Einleitung lauten?
 10. **Bildnachweis im Impressum (aus PR #9):** Die dritte Zeile nennt nur GoLet GmbH und Mertens Schabow Steuerberatung. Porträt und Logo von Florian Ehrlich sind dort nicht genannt. Eine Änderung läuft über `docs/rechtstexte/impressum.md` und braucht die Freigabe von Thilo. Dabei auch die Rechte des Fotografen klären. Keine rechtliche Bewertung aus dem Chat.
 11. **Datenschutzerklärung, Abschnitt 6 (aus PR #9):** Sie zählt die verlinkten Websites auf: Instagram, Spotify, hygge-homes.de sowie GoLet GmbH und Mertens Schabow Steuerberatung. Der Link auf florian-ehrlich.de fehlt dort. Eine Änderung läuft über `docs/rechtstexte/datenschutz.md` und braucht die Freigabe von Thilo. Keine rechtliche Bewertung aus dem Chat.
-12. **Vergütung (aus PR #9):** Die Seite nennt keine Vergütung für Empfehlungen, weil es bei GoLet und Mertens Schabow keine gibt. Gilt das auch für Florian Ehrlich? Wenn nicht, ist zu entscheiden, ob die Seite das sagen muss.
+12. **Neue Texte der Partnerkarten (aus PR #9):** Die Texte zu GoLet und Mertens Schabow hat Claude Code aus den Websites der Partner formuliert. Die Freigabe der Partner umfasst bisher Fotos, Name und Logos, nicht diese Texte. Vor dem Bewerben der Seite von Thilo und den Partnern bestätigen lassen. Bewusst nicht übernommen: Zahlen von der Website von GoLet (dort stehen 140 und 246 umgenutzte Objekte nebeneinander), Preise, Erfolgsquoten und Aussagen zu Mehreinnahmen.
+13. **Vergütung (aus PR #9):** Die Seite nennt keine Vergütung für Empfehlungen, weil es bei GoLet und Mertens Schabow keine gibt. Gilt das auch für Florian Ehrlich? Wenn nicht, ist zu entscheiden, ob die Seite das sagen muss.
 
 ## 10. Offene Owner-Schritte
 
 PR #7 und PR #8 sind gemerged (20. Dezember 2026). Damit ist die Seite in Production für Suchmaschinen freigegeben. Reihenfolge der offenen Schritte:
 
 1. Vercel Pro abschließen. Vom Owner zurückgestellt (Stand 20. Dezember 2026), bleibt offen. Grund: Hobby ist laut Vercel auf nicht kommerzielle, private Nutzung beschränkt, und die Verkaufsseite ist unter eigener Domain erreichbar. Der Plan gilt für das ganze Team.
-2. PR #9 prüfen und mergen. Er nimmt Florian Ehrlich als dritten Partner auf. Vorher die Vorschau ansehen und die Rückfragen im PR beantworten (Abschnitt 9, Punkt 9 bis 12).
+2. PR #9 prüfen und mergen. Er nimmt Florian Ehrlich als dritten Partner auf. Vorher die Vorschau ansehen und die Rückfragen im PR beantworten (Abschnitt 9, Punkt 9 bis 13).
 3. Antwortadresse einer Testanfrage prüfen, falls noch nicht geschehen: Antwortet man auf die Mail, geht sie an den Anfragenden.
-4. Schreibweise "Johannes Leutgeb, Geschäftsführer" gegen das Impressum von GoLet prüfen, falls noch nicht geschehen.
+4. Erledigt am 22. Dezember 2026: Die Schreibweise "Johannes Leutgeb" stimmt mit dem Impressum von GoLet überein ("Vertreten durch: Dipl.-Ing. (FH) Johannes Leutgeb"). Die Startseite von GoLet nennt ihn "Geschäftsführer von GoLet".
 5. Prüfbericht der Vorprüfung durch Claude Code laufen lassen (Bildgrößen, Build-Größe, Barrierefreiheit), Bericht lesen, Auffälligkeiten entscheiden. Das Vorschaubild ist mit PR #7 erledigt.
 6. Entscheiden: Logo von Mertens Schabow tauschen oder alle Logos entfernen. Seit PR #9 hat auch die dritte Karte ein Logo, die Empfehlung "dann beide entfernen" aus Session 4 stammt aus der Zeit davor. Diese Entscheidung war für die Zeit vor dem Livegang vorgesehen und ist noch offen.
 7. Livegang auf der Domain prüfen, das ist nach dem Merge von PR #7 noch nicht geschehen: Testanfrage über die Domain senden. Im Browser https://www.hygge-homes-academy.de/robots.txt und https://www.hygge-homes-academy.de/sitemap.xml aufrufen. Die robots.txt muss "Allow: /" und die Zeile zur Sitemap zeigen. Ein geteilter Link muss das Vorschaubild zeigen. Optional die Domain in der Google Search Console anmelden und die Sitemap einreichen.
